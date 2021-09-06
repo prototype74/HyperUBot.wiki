@@ -58,7 +58,7 @@ Start PowerShell and execute the following command:\
 
 # 2. Download and install HyperUBot
 
-The download and installation is pretty much the same on all POSIX (Linux, macOS etc.) systems. Only users running Windows 10 have to follow different steps.
+The download and installation is pretty much the same on all POSIX (Linux, macOS, Android etc.) systems. Only users running Windows 10 have to follow different steps.
 
 ## POSIX systems
 
@@ -74,6 +74,8 @@ Change the directory to `HyperUBot` by executing the following command:\
 `cd HyperUBot`
 
 ## Windows
+
+Here you will need your web browser, the 7-Zip app (you installed before) and PowerShell.
 
 1. Get the latest release from here: https://github.com/prototype74/HyperUBot/releases/latest. Make sure you download it as ZIP `Source code(zip)`
 2. Create a new folder and name it `HyperUBot`. It doesn't matter where you create the folder but still it is recommended to keep it somewhere in `C:\Users\YourPCname\` or `C:\Users\YourPCname\Desktop` to find it easier later. **Remember the full path!** You can copy the path from **Windows Explorer Path Bar**.
