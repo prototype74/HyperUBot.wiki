@@ -1,3 +1,33 @@
-Welcome to the HyperUBot wiki!
+# What is this?
 
-Here you can find an interactive guide in how to install, configure and develop for HyperUBot!
+HyperUBot is a modular Telegram userbot written in Python which uses the [Telethon](https://github.com/LonamiWebs/Telethon)'s API library by [LonamiWebs](https://github.com/LonamiWebs). It does not require any form of database. It has support to be fully translatable, contains it's own package manager, with an [official repo](https://github.com/nunopenim/module-universe) and the possibility to configure multiple extra community repos to get new modules independent to bot updates. It contains also a sideloader for `.py` files sent in chat. The aim of this userbot is to become an extension of it's own user. Instead of coming cluttered with all kinds of packages, it is fully customizable, aiming to be fast.
+
+# Compatibility
+
+HyperUBot works with Windows _(PowerShell and WSL)_, macOS, Linux _(Ubuntu, Arch linux etc.)_ and Android. Cloud platforms like Heroku are **not** supported, due to the way how these platforms handle bash processes, something needed for some bash based commands.
+
+We recommend using Ubuntu 18.04 or 20.04, as it's setup is a lot easier, and straight forward (there is no need of installing a package manager, such as apt-get, since it comes by default.)
+
+## Supported platforms
+
+- Android (Termux)
+- Debian Based Distros (Native Linux, WSL)
+- Red Hat Based Distros (Native Linux)
+- macOS
+- Windows (PowerShell)
+
+# Maintainers
+
+- [nunopenim](https://github.com/nunopenim)
+- [prototype74](https://github.com/prototype74)
+
+# Credits
+
+## Special thanks
+
+- [KebapciEBY](https://github.com/KebapciEBY), for the support and ideas he gave during development.
+
+## Translators
+
+- [nunopenim](https://github.com/nunopenim), for the Portuguese translation
+- [prototype74](https://github.com/prototype74), for the German translation
