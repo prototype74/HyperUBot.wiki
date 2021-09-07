@@ -5,8 +5,7 @@ Modules (or also called plugins) are the core features of all userbots and offer
 A module to help you to manage your or a friend's group easier. Includes common commands such as ban, unban, promote, etc.
 > Note: most commands in this module require obviously admin privileges to work properly
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.adminlist** _[optional: "link/id"]_:\
 Lists all admins from a channel or group (remotely).
@@ -107,8 +106,7 @@ Examples:\
 
 The interface for the [Combot Anti-Spam System API](https://cas.chat/). It allows you to check a specific user for CAS bans or an entire group, via the designated commands.
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.cascheck** _[optional: "username/id/link"] or reply_:\
 Checks if an user is CAS Banned or a whole group for CAS Banned users.
@@ -130,8 +128,7 @@ Downloads/updates the CSV data for CAS check command.
 
 Get most various information from a channel, group or supergroup such as creation date, message counts, deletions, former name, etc.
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.chatid**:\
 Gets the ID of a channel or group in the current chat.
@@ -166,8 +163,7 @@ This module allows you to delete your or in groups messages faster. Someone spam
 > - All commands from this module require admin privileges to delete other people's messages
 > - **This module is not intended to delete someone's else whole group history!**
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.del**:\
 Deletes the replied message.
@@ -183,8 +179,7 @@ Purges all messages between the latest and replied message. **Please don't abuse
 
 The Feature Manager module allows the user to enable/disable a command/feature in real time and no, the `.enable` and `.disable` commands cannot be disabled.
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.disable** _name of command/alias or feature_:\
 Disable the given command or feature. Works with aliases too.
@@ -211,8 +206,7 @@ Examples:\
 
 A module that takes use of the GitHub API. This module allows you to check for releases from a specific user and repository.
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.git** _user/repo_:\
 Checks for releases on the specified user/repo combination
@@ -224,8 +218,7 @@ Example:\
 
 Provides information from a specific group participant like permissions, restriction date, join date, etc.
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.minfo** (alias **.member**) _[optional: "tag/id group"] or reply_:\
 Get (remotely) info of a member from a supergroup.
@@ -241,8 +234,7 @@ Examples:\
 
 This module includes commands that work only with messages, such as `.msgs` or `.pin`.
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.msgs** _[optional: "username/id" "group"] or reply_:\
 Gets the amount of sent messages from an user (includes any message like text messages, voice notes, videos etc.).
@@ -281,8 +273,7 @@ Example:\
 
 The miscelaneous module contains a small set of tools that did not quite fit any of the other modules, but at the same time were too simple to have their own module.
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.coinflip**:\
 Flips a coin and returns heads or tails, depending on the result.
@@ -305,8 +296,7 @@ Examples:\
 
 This module manages to access the description, usage and information about modules and their commands
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.listcmds** (alias **.help**) _[optional: name of command/feature]_ (since v4.0.0):\
 lists all available commands and features from all modules to use. Pass the name of a command/feature to get the usage of the specific command/feature.
@@ -338,8 +328,7 @@ Examples:\
 
 Package manager module allows the user to install new modules. Modules from [module-universe](https://github.com/nunopenim/module-universe) can be downloaded with the help of this module to allow the user to get new modules without waiting for new updates for the bot. There are also modules made by the community. So make sure to check them out too!
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.pkg** update _[optional: "list of owner/repo combos"]_:\
 Updates data of all repositories. If repo urls are given e.g `.pkg update nunopenim/module-universe` then only the specific repo(s) will be updated. This command can also be used to add new repos by using the `owner/repo` combo.
@@ -393,8 +382,7 @@ Examples:\
 
 Not exactly what it sounds like, but still this module includes useful features like translation or text-to-speech.
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.currency** _"amount" "From ISO" [optional: "To ISO"]_:\
 Converts input currency to target currency (default: USD).
@@ -444,8 +432,7 @@ Example:\
 
 The sideloader module allows you to sideload Python files with ease. To do such, all you have to do is reply to a `.py` file sent in the chat as a document!
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.sideload** (alias **.install**) _force_:\
 Sideloads a Python script file sent as a document to the chat. Reply to such. You can use the force argument to `force` installation, if a user space module with the same name already exists
@@ -462,8 +449,7 @@ Example:\
 
 This module contains a set of system tools for the bot. It allows you to check the bot uptime, the server uptime, the versions of all the bot's components, the specifications of the server system, and some bot power controls.
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.reboot**:\
 Reboots the bot!
@@ -503,8 +489,7 @@ This module provides tools to run directly shell commands, in the host machine.
 
 > Running shell commands in the bot can and will make permanent changes to the host system. Bad things will happen if you run the bot as sudo/root!
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.shell** _command_:\
 Executes in the server machine shell prompt (bash, powershell or zsh) the specified command.
@@ -518,8 +503,7 @@ Example:\
 
 The updater module allows the user to update the userbot to the latest release if available.
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.update** _upgrade_:\
 Checks for updates, and if available, displays the latest version and instructions.
@@ -533,8 +517,7 @@ Example:\
 
 Provides information about any user, your statistics, and contains the kickme tool.
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.info** _[optional: "username/id"] or reply_:\
 Gets information about an user.
@@ -566,8 +549,7 @@ Examples:\
 
 This module contains most, if not all, of the userbot's webtools, such as ping, speedtest, RTT calculator and the current datacenter.
 
-Commands
----
+<u>_**Commands**_</u>
 
 **.dc**:\
 Finds the near datacenter to your userbot host.
