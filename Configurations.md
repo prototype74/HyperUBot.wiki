@@ -8,11 +8,11 @@ The essential configurations are stored in a protected file while the optional c
 
 ## Secure configs
 
-Since v5.0.0, the `API Key`, `API Hash` and the `String session` are stored in an AES256 encrypted `secure config` file to protect these sensitive data from unauthorized access. HyperUBot reads the secure config only at initialization part and straight removes the access to these data after the Telegram client has started. This prevents modules to import these values without the knowing of the user.
+Since v5.0.0, the `App api_id (API Key)`, `App api_hash (API Hash)` and the `String session` are stored in an AES256 encrypted `secure config` file to protect these sensitive data from unauthorized access. HyperUBot reads the secure config only at initialization part and straight removes the access to these data after the Telegram client has started. This prevents modules to import these values without the knowing of the user.
 
 ### Create a secure config file using Secure-Config-Updater
 
-The Secure-Config-Updater creates an AES256 encrypted file with your `API Key`, `API Hash` and `String session` stored. If a secure config is required, locate to HyperUBot's directory in your terminal and execute this command:
+The Secure-Config-Updater creates an AES256 encrypted file with your `App api_id (API Key)`, `App api_hash (API Hash)` and `String session` stored. If a secure config is required, locate to HyperUBot's directory in your terminal and execute this command:
 
 - **POSIX systems**: `python3 update_secure_cfg.py` (or `python3.8 update_secure_cfg.py` on some distros)
 - **Windows**: `python update_secure_cfg.py`
