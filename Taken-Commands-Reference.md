@@ -1,6 +1,6 @@
 This contains a sorted (A-Z) list of all the commands used in a stock HyperUBot distribution, and in the [modules-universe](https://github.com/nunopenim/module-universe) repo, to aid module developers in choosing a proper name for their command. Consider these names as taken, and you cannot use them anymore. **This list does not contain commands taken by community repos**.
 
-# Taken commands by [built-in modules](https://github.com/prototype74/HyperUBot/wiki/BuiltIn-Modules):
+# Taken commands by [built-in modules](https://github.com/prototype74/HyperUBot/wiki/BuiltIn-Modules)
 
 - `.adminlist` - Administration module (admin.py)
 - `.ban` - Administration module (admin.py)
@@ -56,7 +56,7 @@ This contains a sorted (A-Z) list of all the commands used in a stock HyperUBot 
 - `.update` - Updater module (updater.py)
 - `.userid` - User module (user.py)
 
-# Taken commands in [modules-universe](https://github.com/nunopenim/module-universe):
+# Taken commands in [modules-universe](https://github.com/nunopenim/module-universe)
  - `.b64dec` - Base64 utilities module (base_64.py)
  - `.b64enc` - Base64 utilities module (base_64.py)
  - `.dspam` - Spam module (spam.py)
