@@ -60,7 +60,7 @@ If so check in releases directory if `update.zip` and `rules.py` exists or if th
 
 ### Get the commit ID
 
-Go to the [Releases](https://github.com/prototype74/HyperUBot/releases/latest) section of HyperUBot's repository. To the left side bar there is the commit ID below the tag version e.g. `6f9bda6` (v5.0.2 release). Copy it, you will **need** this ID to apply the recently downloaded update.
+Go to the [Releases](https://github.com/prototype74/HyperUBot/releases/latest) section of HyperUBot's repository. To the left side bar (mobile version: on top) there is the commit ID below (mobile version: it's next to) the tag version e.g. `6f9bda6` (v5.0.2 release). Copy it, you will **need** this ID to apply the recently downloaded update.
 
 ### Apply the update manually
 
