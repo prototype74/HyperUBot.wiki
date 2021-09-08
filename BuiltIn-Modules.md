@@ -206,7 +206,7 @@ Examples:\
 
 A module that takes use of the GitHub API. This module allows you to check for releases from a specific user and repository.
 
-<u>_*Commands**</u>
+<u>**Commands**</u>
 
 **.git** _user/repo_:\
 Checks for releases on the specified user/repo combination
