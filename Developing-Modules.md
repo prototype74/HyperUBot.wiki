@@ -133,7 +133,7 @@ At this point you have to check out [Telethon docs](https://docs.telethon.dev/en
 
 If a specific configuration is required for your module, add your custom configuration to the existing configurations in your config file. HyperUBot loads all configurations independent from config.env, config.ini or config.py automatically, so any special instruction is not required to add custom configurations.
 
-To get a certain configuration you need to import `getConfig()` from `userbot.sysutils.configurations`. This prefunction allows you to get any config stored in the global configs of HyperUBot which works as followed:
+To get a certain configuration you need to import `getConfig()` from `userbot.sysutils.configuration`. This prefunction allows you to get any config stored in the global configs of HyperUBot which works as followed:
 
 ```python
 getConfig(config_name[, default_value])
