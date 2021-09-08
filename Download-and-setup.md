@@ -2,7 +2,7 @@
 
 Setting up the environment is different on each Operating System which HyperUBot does support. Follow the guide step by step to setup HyperUBot properly on your device. Make sure you follow the step meant for your Operating System!
 
-> **Python 3.8 or newer is always required regradless on which Operating System you will setup HyperUBot**
+> **[Python 3.8](https://www.python.org/) or newer is always required regardless on which Operating System you will setup HyperUBot**
 
 ## Android
 
