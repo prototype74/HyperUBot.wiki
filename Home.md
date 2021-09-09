@@ -4,19 +4,19 @@
 
 HyperUBot is a modular Telegram userbot written in Python which uses the [Telethon](https://github.com/LonamiWebs/Telethon)'s API library by [LonamiWebs](https://github.com/LonamiWebs). It does not require any form of database. It has support to be fully translatable, contains it's own package manager, with an [official repo](https://github.com/nunopenim/module-universe) and the possibility to configure multiple extra community repos to get new modules independent to bot updates. It contains also a sideloader for `.py` files sent in chat. The aim of this userbot is to become an extension of it's own user. Instead of coming cluttered with all kinds of packages, it is fully customizable, aiming to be fast.
 
-# Compatibility
+## Compatibility
 
-HyperUBot works with Windows _(PowerShell and WSL)_, macOS, Linux _(Ubuntu, Arch linux etc.)_ and Android. Cloud platforms like Heroku are **not** supported, due to the way how these platforms handle bash processes, something needed for some bash based commands.
+HyperUBot works with Windows _(PowerShell and WSL)_, macOS, Linux _(Ubuntu, Arch linux etc.)_ and Android. We recommend using `Ubuntu 18.04` or `20.04`, as it's setup is a lot easier, and straight forward (there is no need of installing a package manager, such as apt-get, since it comes by default.)
 
-We recommend using Ubuntu 18.04 or 20.04, as it's setup is a lot easier, and straight forward (there is no need of installing a package manager, such as apt-get, since it comes by default.)
-
-## Supported platforms
+### Supported platforms
 
 - Android (Termux)
 - Debian Based Distros (Native Linux, WSL)
 - Red Hat Based Distros (Native Linux)
 - macOS
 - Windows (PowerShell)
+
+> Cloud platforms like Heroku are **not** supported by us, as these platforms can't handle shell commands, some of our shell based commands (`.ping`, `.rtt` etc.) do need to work properly. Also some cloud platforms may reset the environment which will also reset HyperUBot's saved data and settings.
 
 # Maintainers
 
@@ -27,7 +27,7 @@ We recommend using Ubuntu 18.04 or 20.04, as it's setup is a lot easier, and str
 
 ## Special thanks
 
-- [KebapciEBY](https://github.com/KebapciEBY), for the support and ideas he gave during development.
+- [KebapciEBY](https://github.com/KebapciEBY), for the amazing banner! Also for the support and ideas he gave during development.
 
 ## Translators
 
