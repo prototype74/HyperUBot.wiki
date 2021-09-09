@@ -1,3 +1,5 @@
+![](https://github.com/prototype74/HyperUBot/wiki/resources/hyperanim2021final_KebapciEBY.gif)
+
 # What is this?
 
 HyperUBot is a modular Telegram userbot written in Python which uses the [Telethon](https://github.com/LonamiWebs/Telethon)'s API library by [LonamiWebs](https://github.com/LonamiWebs). It does not require any form of database. It has support to be fully translatable, contains it's own package manager, with an [official repo](https://github.com/nunopenim/module-universe) and the possibility to configure multiple extra community repos to get new modules independent to bot updates. It contains also a sideloader for `.py` files sent in chat. The aim of this userbot is to become an extension of it's own user. Instead of coming cluttered with all kinds of packages, it is fully customizable, aiming to be fast.
