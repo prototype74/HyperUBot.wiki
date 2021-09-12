@@ -1,4 +1,4 @@
-The String-Session-Generator allows the user to obtain a new [String Session](https://docs.telethon.dev/en/latest/modules/sessions.html#telethon.sessions.string.StringSession) in combination with the user's `App api_id` (API Key) and `App api_hash` (API Hash) to allow HyperUBot to login into the users account to interact as 'user'bot.
+The String-Session-Generator allows the user to obtain a new [String Session](https://docs.telethon.dev/en/latest/modules/sessions.html#telethon.sessions.string.StringSession) in combination with the user's `App api_id` (API Key) and `App api_hash` (API Hash) to allow HyperUBot to login into the user's account to interact as 'user'bot.
 
 # What are String Sessions?
 
@@ -30,4 +30,4 @@ The String-Session-Generator will prompt you for the following information:
 
 If everything went fine, you should see a **long string** in your terminal (may be green colored). The String-Session-Generator will suggest you to store the generated string into a [secured configuration](https://github.com/prototype74/HyperUBot/wiki/Configurations#secure-configs) to keep it safe from unauthorized access.
 
-> Caution: do not share the String Session with anyone else, as it grants the person who has it, full access to the your account!
+> **Warning**: do not share the String Session with anyone else, as it grants the person who has it, full access to your account!
