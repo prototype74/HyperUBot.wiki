@@ -103,4 +103,4 @@ Missed the start in Setup Assistant? Don't worry, you can always start HyperUBot
 > Enjoy HyperUBot!
 
 ---
-_Issues found? Use the issues tracker in this repository. Questions? Chat with us in our [Telegram group](https://t.me/HyperUBotSupport)!_
+_Issues found? Use the [issues tracker](https://github.com/prototype74/HyperUBot/issues) in this repository. Questions? Chat with us in our [Telegram group](https://t.me/HyperUBotSupport)!_
