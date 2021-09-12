@@ -102,6 +102,8 @@ Missed the start in Setup Assistant? Don't worry, you can always start HyperUBot
 - **POSIX systems**: `python3 -m userbot` (or `python3.8 -m userbot` on some distros)
 - **Windows**: `python -m userbot`
 
+![](https://github.com/prototype74/HyperUBot/wiki/resources/hyperubot_terminal.png)
+
 > Enjoy HyperUBot!
 
 ---
