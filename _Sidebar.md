@@ -1,5 +1,5 @@
 - [Home](https://github.com/prototype74/HyperUBot/wiki)
-- [Download and Setup](https://github.com/prototype74/HyperUBot/wiki/Developing-Modules)
+- [Download and Setup](https://github.com/prototype74/HyperUBot/wiki/Download-and-Setup)
 - [Getting started with basic commands](https://github.com/prototype74/HyperUBot/wiki/Getting-started-with-basic-commands)
 - [Built-in Modules](https://github.com/prototype74/HyperUBot/wiki/BuiltIn-Modules)
 - [Configurations](https://github.com/prototype74/HyperUBot/wiki/Configurations)
