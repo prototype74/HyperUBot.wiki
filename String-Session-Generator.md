@@ -1,0 +1,29 @@
+The String-Session-Generator allows the user to obtain a new [String Session](https://docs.telethon.dev/en/latest/modules/sessions.html#telethon.sessions.string.StringSession) in combination with the user's `App api_id` (API Key) and `App api_hash` (API Hash) to allow HyperUBot to login into the users account to interact as 'user'bot.
+
+# What are String Sessions?
+
+Besides String Sessions there are Memory Sessions and SQLite Sessions supported by Telethon. HyperUBot, however uses String Sessions as it contains necessary data only to authentificate the user account while establishing a connection to Telegram's server. By this, you don't need to re-login each time when starting the userbot.
+
+Read more information about (String) Sessions [here](https://docs.telethon.dev/en/latest/concepts/sessions.html#id2)
+
+# Obtain your App api_id and App api_hash
+
+In order to get a new String Session, you need to create a new Application or use an existing Application at [My Telegram](https://my.telegram.org) to obtain the `App api_id` and `App api_hash`. **These values are individual and shouldn't be shared with anyone else, as these values allow the person to login into your account**.
+
+# Get a new String Session
+
+To get a new String Session, start the String-Session-Generator by locating to HyperUBot's directory and running the following command in terminal:
+
+- **POSIX systems**: `python3 generate_session.py` (or `python3.8 generate_session.py` on some distros)
+- **Windows**: `python generate_session.py`
+
+The String-Session-Generator will prompt you for the following information:
+
+1. Your `App api_id` and `App api_hash`
+2. Your phone number to interact as userbot
+3. Your account's password, if the Two-Step Verification is enabled
+4. Your verification code
+
+If everything went fine, you should see a **long string** in your terminal (may be green colored). The String-Session-Generator will suggest you to store the generated string into a [secured configuration](https://github.com/prototype74/HyperUBot/wiki/Configurations#secure-configs) to keep it safe from unauthorized access.
+
+> Caution: do not share the String Session with anyone else, as it grants the person who has it, full access to the your account!
