@@ -30,4 +30,4 @@ The String-Session-Generator will prompt you for the following information:
 
 If everything went fine, you should see a **long string** in your terminal (may be green colored). The String-Session-Generator will suggest you to store the generated string into a [secured configuration](https://github.com/prototype74/HyperUBot/wiki/Configurations#secure-configs) to keep it safe from unauthorized access.
 
-> **Warning**: do not share the String Session with anyone else, as it grants the person who has it, full access to your account!
+> **Warning**: do not share the String Session with anyone else, as it grants the person who has it, full access to your account! If your string session got leaked, **straight terminate that session**!
