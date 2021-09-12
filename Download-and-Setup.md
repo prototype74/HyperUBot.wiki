@@ -91,6 +91,8 @@ The Setup Assistant guides you through all required processes to run HyperUBot p
 - **POSIX systems**: `python3 setup.py` (or `python3.8 setup.py` on some distros)
 - **Windows**: `python setup.py`
 
+![](resources/setup.png)
+
 After the processes were successful, the Setup Assistant will offer you an option to start HyperUBot now or later (not on Windows). Start it as HyperUBot prepared a welcome message for you after your first setup, don't worry it won't bite :)
 
 # 4. Start HyperUBot

@@ -17,6 +17,8 @@ The Secure-Config-Updater creates an AES256 encrypted file with your `App api_id
 - **POSIX systems**: `python3 update_secure_cfg.py` (or `python3.8 update_secure_cfg.py` on some distros)
 - **Windows**: `python update_secure_cfg.py`
 
+![](https://github.com/prototype74/HyperUBot/wiki/resources/secure_cfg.png)
+
 _**Tip**: Secure-Config-Updater also offers an option to set a password (optional but recommended)_
 
 > Note: if you forgot your password, you have to create a new secure config file!

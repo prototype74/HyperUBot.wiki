@@ -17,6 +17,10 @@ To get a new String Session, start the String-Session-Generator by locating to H
 - **POSIX systems**: `python3 generate_session.py` (or `python3.8 generate_session.py` on some distros)
 - **Windows**: `python generate_session.py`
 
+![](https://github.com/prototype74/HyperUBot/wiki/resources/string_gen.png)
+
+------
+
 The String-Session-Generator will prompt you for the following information:
 
 1. Your `App api_id` and `App api_hash`
