@@ -1,0 +1,12 @@
+- [Home](https://github.com/prototype74/HyperUBot/wiki)
+- [Download and Setup](https://github.com/prototype74/HyperUBot/wiki/Developing-Modules)
+- [Getting started with basic commands](https://github.com/prototype74/HyperUBot/wiki/Getting-started-with-basic-commands)
+- [Built-in Modules](https://github.com/prototype74/HyperUBot/wiki/BuiltIn-Modules)
+- [Configurations](https://github.com/prototype74/HyperUBot/wiki/Configurations)
+- [Community Repos](https://github.com/prototype74/HyperUBot/wiki/Community-Repos)
+- [Recovery System](https://github.com/prototype74/HyperUBot/wiki/Recovery-System)
+- [String-Session-Generator](https://github.com/prototype74/HyperUBot/wiki/String-Session-Generator)
+- Development
+  - [Developing Modules](https://github.com/prototype74/HyperUBot/wiki/Developing-Modules)
+  - [Taken Commands Reference](https://github.com/prototype74/HyperUBot/wiki/Taken-Commands-Reference)
+- [Support](https://github.com/prototype74/HyperUBot/wiki/Support)
