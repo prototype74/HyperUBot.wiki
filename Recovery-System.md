@@ -15,7 +15,6 @@ To start into the Recovery System, locate to HyperUBot's directory and execute t
 
 There are some options such as start options to HyperUBot, applying updates manually or reinstall the whole userbot.
 
-
 ## 1. Start HyperUBot
 
 This option will start HyperUBot normally without any special argument.
@@ -24,19 +23,19 @@ This option will start HyperUBot normally without any special argument.
 
 ## 2. Start HyperUBot (safe mode)
 
-This option will start HyperUBot into safemode. Safmode is a special start which disables all user modules. Useful to remove broken modules without getting spammed with errors.
+This option will start HyperUBot into safemode. Safmode is a special start which disables all user modules. Useful to remove broken/faulty modules without getting spammed with errors.
 
 > Note: not supported on Windows
 
 ## 3. Clear caches
 
-Clears the generated cpython caches in HyperUBot. Useful to remove leftovers from deleted modules.
+Clears the generated CPython caches in HyperUBot. Useful to remove leftovers from deleted modules.
 
 ## 4. Apply update
 
 The Recovery System also offers an option to apply bot updates manually. To do so, you need to get `update.zip`, it's `rules.py` and create the required directory manually **before you start the recovery**.
 
-### Get the update manually on POSIX systems
+### Get the update package manually on POSIX systems
 
 Locate to HyperUBot's directory and execute the following commands in your terminal:
 
@@ -46,7 +45,7 @@ Locate to HyperUBot's directory and execute the following commands in your termi
 
 Check in releases directory if `update.zip` and `rules.py` exists or if the file sizes are not zero. Simply check it by executing `ls -l releases` in your terminal.
 
-### Get the update manually on Windows
+### Get the update package manually on Windows
 
 1. Locate to HyperUBot's directory and create a folder named  `releases`
 2. Open the link https://api.github.com/repos/prototype74/HyperUBot/releases/latest in your browser (make sure your browser supports JSON)
@@ -75,7 +74,7 @@ Go to the [Releases](https://github.com/prototype74/HyperUBot/releases/latest) s
 
 ## 5. Backup current version
 
-This will backup the current installed version. Generated backups are stored a `backup` folder in HyperUBot's directory. If a backup with the same version does exist already, the Recovery System will **overwrite** the old backup archive.
+This will backup the current installed version. Generated backups are stored in a `backup` folder in HyperUBot's directory. If a backup with the same version does exist already, the Recovery System will **overwrite** the old backup archive.
 
 ## 6. Restore
 
