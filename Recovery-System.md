@@ -1,5 +1,7 @@
 The Recovery System is a special service by HyperUBot. It should help the user to be able to recover the userbot from backups or generating new backups to be on the safe side. It's also responsible to apply new updates for HyperUBot. This page will explain the usage and the options the Recovery System does offer.
 
+![](https://github.com/prototype74/HyperUBot/wiki/resources/recovery.png)
+
 > Do not delete the Recovery System. This will break the update mechanism of HyperUBot!
 
 # Start the Recovery System
