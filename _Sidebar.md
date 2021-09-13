@@ -7,6 +7,6 @@
 - [Recovery System](https://github.com/prototype74/HyperUBot/wiki/Recovery-System)
 - [String-Session-Generator](https://github.com/prototype74/HyperUBot/wiki/String-Session-Generator)
 - Development
-  - [Developing Modules](https://github.com/prototype74/HyperUBot/wiki/Developing-Modules)
-  - [Taken Commands Reference](https://github.com/prototype74/HyperUBot/wiki/Taken-Commands-Reference)
+  - [Developing Modules](https://github.com/prototype74/HyperUBot/wiki/dev/Developing-Modules)
+  - [Taken Commands Reference](https://github.com/prototype74/HyperUBot/wiki/dev/Taken-Commands-Reference)
 - [Support](https://github.com/prototype74/HyperUBot/wiki/Support)
