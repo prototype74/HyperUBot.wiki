@@ -963,7 +963,7 @@ ehandler = EventHandler()
 
 @ehandler.on(command="example", outgoing=True)
 async def example(event):
-    print(setColorTextBG("Hello!", ColColorBGor.BLUE))
+    print(setColorTextBG("Hello!", ColorBG.BLUE))
     await event.edit("I just did print a background colored "
                      "text in your terminal!")
     return
@@ -990,7 +990,7 @@ def getConfig(config: str, default=None)
 
 **Example usage**:
 ```python
-from userbot.sysutils.colors import setColorTextBG, ColorBG
+from userbot.sysutils.configuration import getConfig
 from userbot.sysutils.event_handler import EventHandler
 
 ehandler = EventHandler()
@@ -998,9 +998,8 @@ ehandler = EventHandler()
 
 @ehandler.on(command="example", outgoing=True)
 async def example(event):
-    print(setColorTextBG("Hello!", ColColorBGor.BLUE))
-    await event.edit("I just did print a background colored "
-                     "text in your terminal!")
+    myConfig = getConfig("MYCUSTOMCONFIG")  # get your custom config
+    await event.edit("This is my custom config: " + myConfig)
     return
 ```
 
@@ -1046,7 +1045,7 @@ def register_module_info(name: str, authors=None, version=None)
 ```
 
 **Description**:
-> Registers the description of a module which will be viewable in `.modules`
+> Registers the information about a module which will be viewable in `.modules`
 
 **Arguments**:
 > _**name (string)**: name of module_\
@@ -1337,7 +1336,7 @@ def isWSL() -> bool
 ```
 
 **Description**:
-> Check if HyperUBot is running on Windows Subsystem on Linux (2), a feature Windows 10 does offer.
+> Check if HyperUBot is running on Windows Subsystem for Linux (2), a feature Windows 10 does offer.
 
 **Arguments**:
 > `None`
@@ -1436,7 +1435,7 @@ def verAsTuple(version: str) -> tuple
 > _**version (string)**: a 'well-formed' version as string_
 
 **Returns**:
-> version as tuple if string is well-formed else an empty tuple
+> the version as `tuple` if string is well-formed else an empty `tuple`
 
 **Example usage**:
 ```python
