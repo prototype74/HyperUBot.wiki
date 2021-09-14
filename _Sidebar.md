@@ -8,5 +8,6 @@
 - [String-Session-Generator](https://github.com/prototype74/HyperUBot/wiki/String-Session-Generator)
 - Development
   - [Developing Modules](https://github.com/prototype74/HyperUBot/wiki/Developing-Modules)
+  - [Functions](https://github.com/prototype74/HyperUBot/wiki/Functions)
   - [Taken Commands Reference](https://github.com/prototype74/HyperUBot/wiki/Taken-Commands-Reference)
 - [Support](https://github.com/prototype74/HyperUBot/wiki/Support)
