@@ -10,5 +10,6 @@
   - [Developing Modules](https://github.com/prototype74/HyperUBot/wiki/Developing-Modules)
   - [Classes](https://github.com/prototype74/HyperUBot/wiki/Classes)
   - [Functions](https://github.com/prototype74/HyperUBot/wiki/Functions)
+  - [Logging](https://github.com/prototype74/HyperUBot/wiki/Logging)
   - [Taken Commands Reference](https://github.com/prototype74/HyperUBot/wiki/Taken-Commands-Reference)
 - [Support](https://github.com/prototype74/HyperUBot/wiki/Support)
