@@ -87,7 +87,7 @@ The table turns: now your userbot will response to everyone who sent `.example` 
 
 # Freedom for on() listeners! (but only if you're a Hackerman)
 
-The EventHandler offers more than just the `on` listener (remember: `@ehandler.on()`) which is limited for certain stuff only like the pattern, prefix, etc. If you want your command to be executed with a different prefix (not to dots) you can simply use a different listener. We called it `on_Pattern` listener. It offers much more customization for the developer. However we can't explain every detail how it works here. Rather read the docstring of this listener in `event_handler.py` (sysutils folder).
+The EventHandler offers more than just the `on` listener (remember: `@ehandler.on()`) which is limited for certain stuff only like the pattern, prefix, etc. If you want your command to be executed with a different prefix (not to dots) you can simply use a different listener. We called it `on_Pattern` listener. It offers much more customization for the developer. However we can't explain every detail how it works here. Check out [it's wiki](https://github.com/prototype74/HyperUBot/wiki/Classes#userbotsysutilsevent_handler) instead.
 
 Example usage of `on_Pattern`:
 
@@ -113,8 +113,6 @@ async def example(event):
 As soon as you send `!example` in any chat, `EventHandler` will edit it to `example confirmed!`. The example code above works the same to `on` functions we had in our examples before this. The difference is, it will now response to `!` and not to `.` anymore.
 
 You see it's more complex and meant for devs who really want more than just the basics.
-
-> **Tip**: Further information about `EventHandler` needed? Check out [it's wiki](https://github.com/prototype74/HyperUBot/wiki/Classes#userbotsysutilsevent_handler)!
 
 # Extra configurations needed? No problemo! but not too complicated please
 
