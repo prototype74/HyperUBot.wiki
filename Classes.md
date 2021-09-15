@@ -1,6 +1,7 @@
 HyperUBot does offer own predefined classes which are used mainly by the core and some built-in modules already. There are few functions which also work for your own modules. Here we will explain all classes which are allowed to be used in your modules.
 
-**Table of contents**
+<u>**Table of contents**</u>
+
 - [userbot.sysutils.*](#userbotsysutils)
   - [userbot.sysutils.colors](#userbotsysutilscolors)
     - [Color](#1-color)
