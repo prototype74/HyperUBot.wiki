@@ -6,28 +6,17 @@ Before you start to create your own (hopefully not harmful) modules, you need to
 - Create a new Python script (yourscript.py)
 - **Read everything below carefully!**
 - Your new modules do belong to the `modules_user` (HyperUBot/userbot/modules_user) folder. **Do not move them to `modules` folder!**
-- Read the docstrings of each class and/or function. Classes and functions without docstrings are most likely not to be meant to be imported in your modules especially if the name does begin with an underscore! (read below for more info)
 - Last but not least, you will need patience, specially if it's your first time
 
-# Allowed imports
+# Predefined Classes and Functions
 
-Not everything in HyperUBot should be imported to modules as approx. 60% of the code is meant for HyperUBot's core stuff only.
+HyperUBot does offer own predefined [classes](https://github.com/prototype74/HyperUBot/wiki/Classes) and [functions](https://github.com/prototype74/HyperUBot/wiki/Functions). Check them out, as it could save you much time coding your own stuff!
 
-Allowed imports are:
+# Read the Telethon documentation
 
-- `userbot.include` (all scripts)
-- `userbot.sysutils.colors`
-- `userbot.sysutils.configurations` (predefined functions only)
-- `userbot.sysutils.errors`
-- `userbot.sysutils.event_handler`
-- `userbot.sysutils.properties` (class `Properties` only)
-- `userbot.sysutils.registration` (predefined functions only)
-- `userbot.sysutils.sys_funcs`
-- `userbot` (`PROJECT`, `SAFEMODE` and `log` only)
+Telethon has it's own [documentation](https://docs.telethon.dev/en/latest/). If you need anything that may has to get a person's info, your own account settings, understanding the events or anything else that need to send an API request, make sure to read the Telethon docs.
 
-But well being creative is much better than using the creativity of other people, isn't it?
-
-# Knowing the basics
+# Getting started with the basics
 
 For a Python script to be minimally compatible with the bot, and having the possibility to be run as a command, you will need to import the `EventHandler`, from `userbot.sysutils.event_handler`. The EventHandler is capable to catch Telegram events with the help of Telethon such as new messages, edited messages, chat actions (join, leave etc.) and much more. After this, create a new EventHandler object, like the example below:
 
@@ -74,7 +63,7 @@ async def action(event):
 
 > Note: You should guarantee that your command isn't already used by a different module, specially not by modules we made.
 
-# The bad reputation of incoming commands (not bad but neither good)
+# The bad reputation of incoming commands
 
 What's the opposite of outgoing? You think it's incoming? Well yes, that's true. Incoming commands do as you may thought already listen to incoming messages only. Coding wise it's pretty much similar to outgoing commands:
 
@@ -125,9 +114,7 @@ As soon as you send `!example` in any chat, `EventHandler` will edit it to `exam
 
 You see it's more complex and meant for devs who really want more than just the basics.
 
-# How can I get a message, an user or even a whole chat info?
-
-At this point you have to check out [Telethon docs](https://docs.telethon.dev/en/latest/), this is something you have to teach yourself. HyperUBot does offer some features that Telethon may not. Read the next stuff below or check out the functions we made in `include` folder or in `sys_funcs.py` script. Remember, read the docstrings!
+> **Tip**: Further information about `EventHandler` needed? Check out [it's wiki](https://github.com/prototype74/HyperUBot/wiki/Classes#userbotsysutilsevent_handler)!
 
 # Extra configurations needed? No problemo! but not too complicated please
 
@@ -200,7 +187,7 @@ async def action(event):
     return
 ```
 
-> Note: Uh oh! The docstrings are calling, they want you to read them. For real, you should :)
+> **Tip**: Yes, `Properties` has [it's own wiki](https://github.com/prototype74/HyperUBot/wiki/Classes#userbotsysutilsproperties) too
 
 # I want to explain how my command works! And become famous!!1!1!!!11
 
@@ -244,6 +231,8 @@ register_module_info(
 ```
 
 Still not famous? Don't worry, we aren't either :)
+
+> Note: You won't believe it but there is a [Registration wiki](https://github.com/prototype74/HyperUBot/wiki/Functions#userbotsysutilsregistration)!
 
 # My module need extra pip packages!
 
@@ -377,8 +366,6 @@ register_module_info(
     version="1.0"
 )
 ```
-
-If you need more info how pip_utils works, check out it's docstrings [here](https://github.com/prototype74/HyperUBot/blob/master/userbot/include/pip_utils.py)
 
 > Note: Please don't call **installPkg()** unnecessarily as it will spam the terminal logger much. Always check first if it's actually required to install/upgrade a pip package (**checkPkgByDist()** and **checkPkgByImport()**). By this, it will keep the start of HyperUBot fast as it should be.
 
