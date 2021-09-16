@@ -204,7 +204,7 @@ def on_Pattern(self, pattern: str, events, name: str, prefix: str = ".",
 Listen to given pattern depending on Event(s). This event handler gives the most freedom, however you should guarantee that your pattern doesn't cause conflicts with other registered commands/patterns!
 
 **Arguments**:
-> _**pattern (string)**: pattern to listen to (regrular expression)_\
+> _**pattern (string)**: pattern to listen to (regular expression)_\
 > _**events**: Event to add to client. Also supported as `list` of Events_\
 > _**name**: name of feature. should match `pattern` but without `regex`, not required to match `patttern` if `no_cmd` is set_\
 > _**prefix (string)**: the prefix used at the beginning of your pattern e.g. `.example`, `/example` or `!example`. Default is `.`. This is set automatically to a 'string wise none' if `no_cmd` is set_\
