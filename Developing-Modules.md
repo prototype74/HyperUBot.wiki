@@ -51,21 +51,21 @@ log = getLogger(__name__)
 ehandler = EventHandler(log)
 
 @ehandler.on(command="example", hasArgs=True, outgoing=True)
-async def action(event):
+async def example(event):
     await event.edit("This is an example!")
     # Your stuff
     return
 ```
 
 - `command="example"` tells the `EventHandler` to which command it should listen to, to trigger the specific function (your function in this case). As soon as you send `.example` message in any chat, `EventHandler` will execute your function, in other words it will edit your `.example` message to `This is an example!`.
-- `hasArgs=True` tells the `EventHandler` whether your command takes more than just `.example` e.g. `.example test`. We calling this **Arguments** (hasArgs -> has Arguments). Some of our commands we made do accept arguments as well for example .ban, .speedtest etc.
+- `hasArgs=True` tells the `EventHandler` whether your command takes more than just `.example` e.g. `.example test`. We calling this **Arguments** (hasArgs -> has Arguments). Some of our commands we made do accept arguments as well for example `.ban`, `.speedtest` etc.
 - `outgoing=True` tells the `EventHandler` to listen to outgoing messages only, so messages you do sent
 
-> Note: You should guarantee that your command isn't already used by a different module, specially not by modules we made.
+> Note: You should guarantee that your command isn't already used by a different module, specially not by modules we made. We made a [list](https://github.com/prototype74/HyperUBot/wiki/Taken-Commands-Reference) where you can check if our modules use a specific command already.
 
 # The bad reputation of incoming commands
 
-What's the opposite of outgoing? You think it's incoming? Well yes, that's true. Incoming commands do as you may thought already listen to incoming messages only. Coding wise it's pretty much similar to outgoing commands:
+What's the opposite of outgoing? You think it's incoming? Well yes, that may be. Incoming commands do as you may thought already listen to incoming messages only. Coding wise it's pretty much similar to outgoing commands:
 
 ```python
 from userbot.sysutils.event_handler import EventHandler
@@ -74,8 +74,8 @@ from logging import getLogger
 log = getLogger(__name__)
 ehandler = EventHandler(log)
 
-@ehandler.on(command="example", hasArgs=True, incoming=True)  # Look to the left!
-async def action(event):
+@ehandler.on(command="example", hasArgs=True, incoming=True)  # <--- Look to the left!
+async def example(event):
     await event.reply("This is an example response!")
     # Your stuff
     return
@@ -116,7 +116,7 @@ You see it's more complex and meant for devs who really want more than just the 
 
 # Extra configurations needed? No problemo! but not too complicated please
 
-If a specific configuration is required for your module, add your custom configuration to the existing configurations in your config file. HyperUBot loads all configurations independent from config.env, config.ini or config.py automatically, so any special instruction is not required to add custom configurations.
+If a specific configuration is required for your module, [add your custom configuration](https://github.com/prototype74/HyperUBot/wiki/Configurations#add-custom-configurations) to the existing configurations in your config file. HyperUBot loads all configurations independent from `config.env`, `config.ini` or `config.py` automatically, so any special instruction is not required to add custom configurations.
 
 To get a certain configuration you need to import `getConfig()` from `userbot.sysutils.configuration`. This prefunction allows you to get any config stored in the global configs of HyperUBot which works as followed:
 
@@ -138,7 +138,7 @@ from userbot.sysutils.configuration import getConfig  # import getConfig
 ehandler = EventHandler()
 
 @ehandler.on(command="myconfig", hasArgs=True, outgoing=True)
-async def action(event):
+async def example(event):
     myConfig = getConfig("MYCUSTOMCONFIG")  # get your custom config
     await event.edit("This is my custom config: " + myConfig)
     return
@@ -148,7 +148,7 @@ async def action(event):
 
 # Store attributes in a file? Can I do that?
 
-Sure why not. We made a `Properties` class which allow you to store you module attributes to a file. Pretty useful if you want your module to load them later after a reboot, or after a long pause. To do so, import `Properties` from `userbot.sysutils.properties`. Properties have 3 core functions: init_props(), getprop() and setprop()
+Sure why not. We made a `Properties` class which allow you to store you module attributes to a file. Pretty useful if you want your module to load them later after a reboot, or after a long pause. To do so, import `Properties` from `userbot.sysutils.properties`. Properties have 3 core functions: `init_props()`, `getprop()` and `setprop()`
 
 Example usage:
 
@@ -161,7 +161,7 @@ props.setprop("testKey", "testValue")  # store key 'testKey' to 'myprops' file
 print(props.getprop("testKey"))  # get 'testKey' from 'myprops' file
 ```
 
-This is the basic way to use Properties but it's also usable in command functions:
+This is the basic way to use `Properties` but it's also usable in command functions:
 
 ```python
 from userbot.sysutils.event_handler import EventHandler
@@ -175,7 +175,7 @@ props = Properties("myprops")
 props.init_props()
 
 @ehandler.on(command="example", hasArgs=True, outgoing=True)
-async def action(event):
+async def example(event):
     props.setprop("testKey", "testValue")
     my_prop = props.getprop("testKey")
     if my_prop:
@@ -189,11 +189,18 @@ async def action(event):
 
 # I want to explain how my command works! And become famous!!1!1!!!11
 
-HyperUBot allows to register your module and command usage(s) with 3 definitely simply functions which need to be imported from `userbot.sysutils.registration`:
+HyperUBot allows you to register your module and command usage(s) with 3 definitely simply functions which need to be imported from `userbot.sysutils.registration`:
 
-- `register_cmd_usage("name of cmd/feature", "it's arguments", "usage")` -> Register the usage of a command or feature
-- `register_module_desc("description")` -> Register the description of a module
-- `register_module_info("name", "author(s)", "version")` -> Register the info e.g version, author etc. of a module
+```python
+# Register the usage of a command or feature
+register_cmd_usage("name of cmd/feature", "it's arguments", "usage")
+
+# Register the description of a module
+register_module_desc("description")
+
+# Register the info e.g version, author etc. of a module
+register_module_info("name", "author(s)", "version")
+```
 
 As soon as your information are successfully registered, you can view them with the `.modules` or `.listcmds <your cmd>` commands
 
@@ -210,7 +217,7 @@ log = getLogger(__name__)
 ehandler = EventHandler(log)
 
 @ehandler.on(command="example", hasArgs=True, outgoing=True)
-async def action(event):
+async def example(event):
     await event.edit("This is an example!")
     # Your stuff
     return
@@ -223,7 +230,7 @@ register_cmd_usage("example",
 register_module_desc("I'm an example module!")
 register_module_info(
     name="Example",
-    authors="mr.example",
+    authors="Mr.example",
     version="1.0"
 )
 ```
@@ -265,7 +272,7 @@ import requests  # noqa: E402
 
 
 @ehandler.on(command="example", outgoing=True)
-async def action(event):
+async def example(event):
     await event.edit("This is an example!")
     # Do stuff with requests
     return
@@ -305,7 +312,7 @@ import requests  # noqa: E402
 
 
 @ehandler.on(command="example", outgoing=True)
-async def action(event):
+async def example(event):
     await event.edit("This is an example!")
     # Do stuff with requests
     return
@@ -350,7 +357,7 @@ import requests  # noqa: E402
 
 
 @ehandler.on(command="example", outgoing=True)
-async def action(event):
+async def example(event):
     await event.edit("This is an example!")
     # Do stuff with requests
     return
@@ -365,7 +372,7 @@ register_module_info(
 )
 ```
 
-> Note: Please don't call **installPkg()** unnecessarily as it will spam the terminal logger much. Always check first if it's actually required to install/upgrade a pip package (**checkPkgByDist()** and **checkPkgByImport()**). By this, it will keep the start of HyperUBot fast as it should be.
+> Note: Please don't call `installPkg()` unnecessarily as it will spam the terminal logger much. Always check first if it's actually required to install/upgrade a pip package (`checkPkgByDist()` and `checkPkgByImport()`). By this, it will keep the start of HyperUBot fast as it should be.
 
 # I want my commands to support a specific version of HyperUBot only!
 
@@ -416,7 +423,7 @@ register_module_info(
 )
 ```
 
-If the version of HyperUBot does not meet the required version you expect then EventHandler won't add them
+If the version of HyperUBot does not meet the required version you expect then `EventHandler` won't add them
 
 # Can I release my module to finally become famous?
 
@@ -427,4 +434,4 @@ Sure, you can create a community repo and allow people to install your module wi
 Hopefully, the mechanic of developing own modules is now simple and understandable. Still got some questions? Ask [us](https://t.me/HyperUBotSupport)!
 
 
-Happy coding!
+_Happy coding!_
