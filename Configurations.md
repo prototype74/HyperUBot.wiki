@@ -14,7 +14,7 @@ Since v5.0.0, the `App api_id (API Key)`, `App api_hash (API Hash)` and the `Str
 
 The Secure-Config-Updater creates an AES256 encrypted file with your `App api_id (API Key)`, `App api_hash (API Hash)` and `String session` stored. If a secure config is required, locate to HyperUBot's directory in your terminal and execute this command:
 
-- **POSIX systems**: `python3 update_secure_cfg.py` (or `python3.8 update_secure_cfg.py` on some distros)
+- **POSIX systems**: `python3 update_secure_cfg.py` (if it fails, try it by python version e.g. `python3.8 update_secure_cfg.py`)
 - **Windows**: `python update_secure_cfg.py`
 
 ![](https://github.com/prototype74/HyperUBot/wiki/resources/secure_cfg.png)

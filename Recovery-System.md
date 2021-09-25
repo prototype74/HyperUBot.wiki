@@ -8,7 +8,7 @@ The Recovery System is a special service by HyperUBot. It should help the user t
 
 To start into the Recovery System, locate to HyperUBot's directory and execute the following command:
 
-- **POSIX systems**: `python3 recovery.py` (or `python3.8 recovery.py` on some distros)
+- **POSIX systems**: `python3 recovery.py` (if it fails, try it by python version e.g. `python3.8 recovery.py`)
 - **Windows**: `python recovery.py`
 
 # Options

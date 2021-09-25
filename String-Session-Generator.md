@@ -14,7 +14,7 @@ In order to get a new String Session, you need to create a new Application or us
 
 To get a new String Session, start the String-Session-Generator by locating to HyperUBot's directory and running the following command in terminal:
 
-- **POSIX systems**: `python3 generate_session.py` (or `python3.8 generate_session.py` on some distros)
+- **POSIX systems**: `python3 generate_session.py` (if it fails, try it by python version e.g. `python3.8 generate_session.py`)
 - **Windows**: `python generate_session.py`
 
 ![](https://github.com/prototype74/HyperUBot/wiki/resources/string_gen.png)
