@@ -37,27 +37,67 @@ The Recovery System also offers an option to apply bot updates manually. To do s
 
 ### Get the update package manually on POSIX systems
 
-Locate to HyperUBot's directory and execute the following commands in your terminal:
+Locate to HyperUBot's directory and execute the following commands one by one in your terminal:
 
-1. `mkdir releases`
-2. `curl -H "Accept: application/json" https://api.github.com/repos/prototype74/HyperUBot/releases/latest | grep '"zipball_url"' | cut -d '"' -f4 | wget --output-document=releases/update.zip -i -`
-3. `curl -H "Accept: application/json" https://api.github.com/repos/prototype74/HyperUBot/releases/latest | grep '"browser_download_url"' | cut -d '"' -f4 | wget --output-document=releases/rules.py -i -`
+```shell
+mkdir releases
+```
+
+```shell
+get_release=$(curl -H "Accept: application/json" "https://api.github.com/repos/prototype74/HyperUBot/releases/latest")
+```
+
+```shell
+zip_pkg=$(grep '"zipball_url"' <<< "$get_release" | cut -d '"' -f4)
+```
+
+```shell
+rul_py=$(grep '"browser_download_url"' <<< "$get_release" | cut -d '"' -f4)
+```
+
+```shell
+curl -L "$zip_pkg" --output ./releases/update.zip
+```
+
+```shell
+curl -L "$rul_py" --output ./releases/rules.py
+```
 
 Check in releases directory if `update.zip` and `rules.py` exists or if the file sizes are not zero. Simply check it by executing `ls -l releases` in your terminal.
 
 ### Get the update package manually on Windows
 
-1. Locate to HyperUBot's directory and create a folder named  `releases`
-2. Open the link https://api.github.com/repos/prototype74/HyperUBot/releases/latest in your browser (make sure your browser supports JSON)
-3. Search for `zipball_url` it should be at the bottom of the site. Click on the link, it will download the ZIP file
-4. Search for `browser_download_url` it should be at the bottom of the site but before `zipball_url`. Click on the link, it will download the `rules.py` file
-5. Rename the downloaded ZIP file to `update.zip` move the `update.zip` and `rules.py` to the `releases` folder in HyperUBot's directory
+Locate to HyperUBot's directory and execute the following commands one by one in PowerShell:
 
-The stucture should be now like this:\
-_HyperUBot\releases\rules.py_\
-_HyperUBot\releases\update.zip_
+```PowerShell
+New-Item -Path . -Name "releases" -ItemType "directory"
+```
 
-If so check in releases directory if `update.zip` and `rules.py` exists or if the file sizes are not zero.
+```PowerShell
+$get_release = Invoke-WebRequest -Uri "https://api.github.com/repos/prototype74/HyperUBot/releases/latest"
+```
+
+```PowerShell
+$json_obj = ConvertFrom-Json $([String]::new($get_release.Content))
+```
+
+```PowerShell
+$zip_pkg = $json_obj.zipball_url
+```
+
+```PowerShell
+$rul_py = $json_obj.assets.browser_download_url
+```
+
+```PowerShell
+Invoke-WebRequest $zip_pkg -OutFile .\releases\update.zip
+```
+
+```PowerShell
+Invoke-WebRequest $rul_py -OutFile .\releases\rules.py
+```
+
+Check in releases directory if `update.zip` and `rules.py` exists or if the file sizes are not zero. Simply check it by executing `Get-ChildItem -Path releases` in PowerShell.
 
 ### Get the commit ID
 
