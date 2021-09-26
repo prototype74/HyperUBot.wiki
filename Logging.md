@@ -70,24 +70,40 @@ async def example(event):
         log.error("Seems like I can't edit the message!")
     return
 ```
-
-**In Terminal it will look like this**:\
-_`[1970-01-01 12:00:00] I: userbot.modules_user.example: Running command '.example'`_\
-In case calling `test_func()` didn't work:\
-_`[1970-01-01 12:00:00] W: userbot.modules_user.example: Oops! I couldn't say hi!`_\
-In case editing the message didn't work:\
-_`[1970-01-01 12:00:00] E: userbot.modules_user.example: Seems like I can't edit the message!`_\
-In case import `xyz_module` failed:\
-_`[1970-01-01 12:00:00] C: userbot.modules_user.example: Couldn't import 'my_module'`_
-
-**In log file**:\
-_`[1970-01-01 12:00:00] 1234 I: userbot.modules_user.example: example: Running command '.example' [example.py:18]`_\
-In case calling `test_func()` didn't work:\
-_`[1970-01-01 12:00:00] 1234 W: userbot.modules_user.example: example: Oops! I couldn't say hi! [example.py:22]`_\
-In case editing the message didn't work:\
-_`[1970-01-01 12:00:00] 1234 E: userbot.modules_user.example: example: Seems like I can't edit the message! [example.py:27]`_\
-In case import `xyz_module` failed:\
-_`[1970-01-01 12:00:00] 1234 C: userbot.modules_user.example: <module>: Couldn't import 'my_module' [example.py:10]`_
+------
+**In Terminal it will look like this**:
+```
+[1970-01-01 12:00:00] I: userbot.modules_user.example: Running command '.example'
+```
+In case calling `test_func()` didn't work:
+```
+[1970-01-01 12:00:00] W: userbot.modules_user.example: Oops! I couldn't say hi!
+```
+In case editing the message didn't work:
+```
+[1970-01-01 12:00:00] E: userbot.modules_user.example: Seems like I can't edit the message!
+```
+In case import `xyz_module` failed:
+```
+[1970-01-01 12:00:00] C: userbot.modules_user.example: Couldn't import 'my_module'
+```
+------
+**In log file**:
+```
+[1970-01-01 12:00:00] 1234 I: userbot.modules_user.example: example: Running command '.example' [example.py:18]
+```
+In case calling `test_func()` didn't work:
+```
+[1970-01-01 12:00:00] 1234 W: userbot.modules_user.example: example: Oops! I couldn't say hi! [example.py:22]
+```
+In case editing the message didn't work:
+```
+[1970-01-01 12:00:00] 1234 E: userbot.modules_user.example: example: Seems like I can't edit the message! [example.py:27]
+```
+In case import `xyz_module` failed:
+```
+[1970-01-01 12:00:00] 1234 C: userbot.modules_user.example: <module>: Couldn't import 'my_module' [example.py:10]
+```
 
 # Get or view hyper.log file
 
