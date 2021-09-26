@@ -1,4 +1,4 @@
-# 1. Run the installer! Remotely?
+# 1. Install HyperUBot! Remotely?
 
 We made simple installers for both **POSIX** and **Windows** platforms which are remotely executable. **POSIX systems are Android, Arch Linux, Debian distros, Red Hat distros and macOS**. The aim of these installers are to save up much time to the user by just running one command instead of 4 or 5 commands. To start the installation of HyperUBot follow the next section meant for your operating system.
 
@@ -36,11 +36,12 @@ The Execution Policy has to be `RemoteSigned` as it's required for the [Scoop Pa
 powershell -noexit "Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/prototype74/HyperUBot/master/installer.ps1')"
 ```
 
-If you want to change the Execution Policy back to Restricted (optional):
+If you want to change the Execution Policy back to `Restricted` (optional):
 ```PowerShell
 Set-ExecutionPolicy Restricted -scope CurrentUser
 ```
-### Tested platforms (and their versions) by us
+
+## Tested platforms (and their versions) by us
 
 Just in case you're interested on which platforms we did run HyperUBot:
 - Android 7.1.1
@@ -60,9 +61,9 @@ Just in case you're interested on which platforms we did run HyperUBot:
 - Windows 11 Pro (PowerShell 5.1)
 - Windows Subsystem for Linux (Ubuntu 20.04 LTS)
 
-# 2. HyperUBot's Setup Assistant (optional?)
+# 2. HyperUBot's Setup Assistant (not so optional?)
 
-The Setup Assistant guides you through all required processes to run HyperUBot properly on your device such as creating the configuration files, getting your `App api_id` and `App api_hash`, generating a `String session`, installing the pip requirements etc. If you skipped, cancelled or whatever the Setup Assistant you can always start it again by locating to HyperUBot's directory and execute the following command in terminal:
+The Setup Assistant guides you through all required processes to run HyperUBot properly on your device such as creating the configuration files, getting your `App api_id` and `App api_hash`, generating a `String session`, installing the pip requirements etc. If you skipped, cancelled or whatever the Setup Assistant after the installation you can always start it again by locating to HyperUBot's directory and execute the following command in terminal:
 
 - **POSIX systems**: `python3 setup.py` (if it fails, try it by python version e.g. `python3.8 setup.py`)
 - **Windows**: `python setup.py`
