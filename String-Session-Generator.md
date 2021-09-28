@@ -8,14 +8,14 @@ Read more information about (String) Sessions [here](https://docs.telethon.dev/e
 
 # Obtain your App api_id and App api_hash
 
-![](./resources/mytelegram.jpg)
+![](https://github.com/prototype74/HyperUBot/wiki/resources/mytelegram.jpg)
 
 In order to get a new String Session, you need to create a new Application or use an existing Application at [My Telegram](https://my.telegram.org) to obtain the `App api_id` and `App api_hash`:
 1. Login to My Telegram: [https://my.telegram.org](https://my.telegram.org)
 2. Go to `API development` tools and fill out the form
 3. Get your `App api_id` and `App api_hash` like you see in the picture below
 
-![](./resources/mytelegram_ids.jpg)
+![](https://github.com/prototype74/HyperUBot/wiki/resources/mytelegram_ids.jpg)
 
 > **Note**: These values are individual and shouldn't be shared with anyone else, as these values allow the person to login into your account
 
