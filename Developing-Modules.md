@@ -8,11 +8,11 @@ Before you start to create your own (hopefully not harmful) modules, you need to
 - Your new modules do belong to the `modules_user` (HyperUBot/userbot/modules_user) folder. **Do not move them to `modules` folder!**
 - Last but not least, you will need patience, specially if it's your first time
 
-# Predefined Classes and Functions
+## Predefined Classes and Functions
 
 HyperUBot does offer own predefined [classes](https://github.com/prototype74/HyperUBot/wiki/Classes) and [functions](https://github.com/prototype74/HyperUBot/wiki/Functions). Check them out, as it could save you much time coding your own stuff!
 
-# Read the Telethon documentation
+## Read the Telethon documentation
 
 Telethon has it's own [documentation](https://docs.telethon.dev/en/latest/). If you need anything that may has to get a person's info, your own account settings, understanding the events or anything else that need to send an API request, make sure to read the Telethon docs.
 
