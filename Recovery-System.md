@@ -124,7 +124,7 @@ Lists generated backups and restores the selected backup archive.
 
 ## 7. Reinstall HyperUBot
 
-This option will delete all downloaded user modules, the configurations including the string session and any other data in HyperUBot's directory. At last, the latest release will be installed automatically and you have to [setup](https://github.com/prototype74/HyperUBot/wiki/Download-and-setup#3-hyperubots-setup-assistant) everything again
+This option will delete all downloaded user modules, the configurations including the string session and any other data in HyperUBot's directory. At last, the latest release will be installed automatically and you have to [setup](https://github.com/prototype74/HyperUBot/wiki/Installation-and-Setup#2-hyperubots-setup-assistant-not-so-optional) everything again
 
 > **Warning**: this process **CANNOT** be undone!
 
