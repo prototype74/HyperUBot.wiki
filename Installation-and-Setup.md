@@ -8,8 +8,9 @@ We made simple installers for both **POSIX** and **Windows** platforms which are
 
 ## POSIX systems
 > **Notes before you proceed**:
-> - Android users need the Termux application from [Google Play Store](https://play.google.com/store/apps/details?id=com.termux&hl=en) (deprecated) or [F-Droid](https://f-droid.org/packages/com.termux/). Requried Android version depends on the Termux application (current Termux release requires at least Android 7.0+). More information about Termux [here](https://termux.com/).
-> - It may be possible that not all distros come with `curl` preinstalled. If it's not installed, install it first as the command below will fail without `curl`!
+> - **Android** users need the Termux application from [Google Play Store](https://play.google.com/store/apps/details?id=com.termux&hl=en) (deprecated) or [F-Droid](https://f-droid.org/packages/com.termux/). Requried Android version depends on the Termux application (current Termux release requires at least Android 7.0+). More information about Termux [here](https://termux.com/).
+> - **macOS** users will require [Xcode](https://developer.apple.com/xcode/) as it is required for [Homebrew](https://brew.sh/)
+> - It may be possible that not all distros come with `cURL` preinstalled. If it's not installed, install it first as the command below will fail without `cURL`!
 > - On some platforms the installer will require `sudo` to install the pre-requisites packages
 
 Execute the following command in your terminal to finally start to install HyperUBot:
@@ -20,10 +21,11 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/prototype74/HyperUBot/ma
 ## Windows
 > **Notes before you proceed**:
 > - If you want to setup HyperUBot on **Windows Subsystem for Linux** follow the POSIX systems section above instead!
-> - Make sure you have at least Python 3.8 installed. If you don't have Python installed at all, you can get it from [https://www.python.org](https://www.python.org) or from [Microsoft Store](https://www.microsoft.com/store/productId/9MSSZTT1N39L).
+> - Make sure you have at least Python 3.8 installed. If you don't have Python installed at all, you can get it from [https://www.python.org](https://www.python.org) or from [Microsoft Store](https://www.microsoft.com/en-us/search/shop/Apps?q=Python+Software+Foundation).
+> - **Visual Studio Build Tools with Desktop development with C++ component is required for some pip packages HyperUBot does need. If you don't have it installed, you can get it from [https://visualstudio.microsoft.com/visual-cpp-build-tools](https://visualstudio.microsoft.com/visual-cpp-build-tools)**
 > - At least PowerShell 5 is required
 
-Check first in PowerShell if the Execution Policy is not Restricted:
+Check first in PowerShell if the Execution Policy is not `Restricted`:
 ```PowerShell
 Get-ExecutionPolicy
 ```
@@ -31,7 +33,7 @@ If it prints `Restricted` then change it to `RemoteSigned`:
 ```PowerShell
 Set-ExecutionPolicy RemoteSigned -scope CurrentUser
 ```
-The Execution Policy has to be `RemoteSigned` as it's required for the [Scoop Package Manager](https://scoop.sh/) to allow us to install the required pre-requisites packages for HyperUBot. If you installed Python successfully and the Execution Policy is set to RemoteSigned, execute the following command in PowerShell to finally start to install HyperUBot:
+The Execution Policy has to be `RemoteSigned` as it's required for the [Scoop Package Manager](https://scoop.sh/) to allow us to install the required pre-requisites packages for HyperUBot. If you installed Python successfully and the Execution Policy is set to `RemoteSigned`, execute the following command in PowerShell to finally start to install HyperUBot:
 ```PowerShell
 powershell -noexit "Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/prototype74/HyperUBot/master/installer.ps1')"
 ```
@@ -44,6 +46,7 @@ Set-ExecutionPolicy Restricted -scope CurrentUser
 ## Tested platforms (and their versions) by us
 
 Just in case you're interested on which platforms we did run HyperUBot:
+- AlmaLinux 8.4
 - Android 7.1.1
 - Android 8.0.0
 - Android 9
@@ -52,11 +55,13 @@ Just in case you're interested on which platforms we did run HyperUBot:
 - Arch Linux
 - Fedora 33
 - Fedora 34
-- macOS Catalina 10.15.5
+- Linux Mint 20.2
 - macOS Big Sur 11.6
+- macOS Catalina 10.15.5
 - Ubuntu 18.04 LTS
 - Ubuntu 19.04
 - Ubuntu 20.04 LTS
+- Ubuntu 21.04
 - Windows 10 Home (PowerShell 5.1)
 - Windows 11 Pro (PowerShell 5.1)
 - Windows Subsystem for Linux (Ubuntu 20.04 LTS)
