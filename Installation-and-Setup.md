@@ -22,7 +22,6 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/prototype74/HyperUBot/ma
 > **Notes before you proceed**:
 > - If you want to setup HyperUBot on **Windows Subsystem for Linux** follow the POSIX systems section above instead!
 > - Make sure you have at least Python 3.8 installed. If you don't have Python installed at all, you can get it from [https://www.python.org](https://www.python.org) or from [Microsoft Store](https://www.microsoft.com/en-us/search/shop/Apps?q=Python+Software+Foundation).
-> - **Visual Studio Build Tools with Desktop development with C++ component is required for some pip packages HyperUBot does need. If you don't have it installed, you can get it from [https://visualstudio.microsoft.com/visual-cpp-build-tools](https://visualstudio.microsoft.com/visual-cpp-build-tools)**
 > - At least PowerShell 5 is required
 
 Check first in PowerShell if the Execution Policy is not `Restricted`:
@@ -63,6 +62,7 @@ Just in case you're interested on which platforms we did run HyperUBot:
 - Ubuntu 20.04 LTS
 - Ubuntu 21.04
 - Windows 10 Home (PowerShell 5.1)
+- Windows 11 Home (PowerShell 5.1)
 - Windows 11 Pro (PowerShell 5.1)
 - Windows Subsystem for Linux (Ubuntu 20.04 LTS)
 
