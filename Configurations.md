@@ -1,6 +1,6 @@
 # What are configurations?
 
-HyperUBot supports configurations which allow the user to set different settings when needed. The `API Key`, `API Hash` and the `String session` are the most essential configurations in order to run the userbot properly. All other pre-defined configurations are optional and not required to run the userbot. The optional configurations bring up different useful features e.g. allow the user to set a different language, logging events or change the download path of downloaded files. HyperUBot's configurations system has no limitation, in other words, the user can add tons of configs without waiting for the Maintainers to add support for them.
+HyperUBot supports configurations which allow the user to set different settings when needed. The `App api_id (API Key)`, `App api_hash (API Hash)` and the `String session` are the most essential configurations in order to run the userbot properly. All other pre-defined configurations are optional and not required to run the userbot. The optional configurations bring up different useful features e.g. allow the user to set a different language, logging events or change the download path of downloaded files. HyperUBot's configurations system has no limitation, in other words, the user can add tons of configs without waiting for the Maintainers to add support for them.
 
 # Secure and optional configurations
 
@@ -54,7 +54,7 @@ There are 3 types of config files supported by HyperUBot:
 1. Locate to HyperUBot's directory
 2. Open the `userbot` folder
 3. Find your config file (config.env, config.ini or config.py)
-4. Open it in an Editor (Nano editor is recommended when editing in Terminal)
+4. Open it in an editor (Nano editor is recommended when editing in Terminal)
 5. Add your configs under the last config
 
 Example with config.py:
@@ -78,11 +78,9 @@ class ConfigClass(object):
 
 **This section explains all pre-defined configurations used by HyperUBot**
 
-**API_KEY** - _datatype: `string` or `integer`_ (deprecated since v5.0.0):\
-Your App api_id from [My Telegram](https://my.telegram.org/)\
-Example: `API_KEY = 123456`
-
-> Note: required for HyperUBot v4.1.0 and below
+**ALLOW_SIDELOAD** - _datatype: `boolean`_ (since v5.0.0):\
+Allow the bot to sideload modules from Telegram chats. By enabling this config you accept the risk of sideloading modules.\
+Example: `ALLOW_SIDELOAD = True` (config.ini: `ALLOW_SIDELOAD = yes`)
 
 ------
 
@@ -95,19 +93,31 @@ Example: `API_HASH = "123456789abcdefghijklmnopqrstuvw"`
 
 ------
 
-**STRING_SESSION** - _datatype: `string`_ (deprecated since v5.0.0):\
-The string session allows the userbot to login into your Telegram account.\
-**IMPORTANT: DO NOT SHARE THIS VALUE WITH ANYONE ELSE!**\
-Example: `STRING_SESSION = "1uphrg_fiewjfp9mcfewiopcmuipqiufie9um09c0m4u3t04vmu943tuvavtw0tvtOUN9Hipbljubwni987biwfq="`
+**API_KEY** - _datatype: `string` or `integer`_ (deprecated since v5.0.0):\
+Your App api_id from [My Telegram](https://my.telegram.org/)\
+Example: `API_KEY = 123456`
 
 > Note: required for HyperUBot v4.1.0 and below
 
 ------
 
-**UBOT_LANG** - _datatype: `string`_:\
-Userbot display language.\
-Supported languages: English (EN), German (DE) and Portuguese (PT)\
-Example: `UBOT_LANG = "en"` (config.ini: `UBOT_LANG = en`)
+**CLIENT_CONNECT_RETRIES** - _datatype: `int`_ (since v6.3.1):\
+How many times the client should try to reconnect to the Telegram servers.\
+Value -1 means infinity tries.\
+Example: `CLIENT_CONNECT_RETRIES = 7`
+
+------
+
+**CLIENT_RETRY_DELAY** - _datatype: `float` or `integer`_ (since v6.3.1):\
+Delay in seconds between automatic reconnect.\
+Example: `CLIENT_RETRY_DELAY = 10`
+
+------
+
+**COMMUNITY_REPOS** - _datatype: `list`_:\
+Community extra repos, includes a list of string with owner/repo-combost.\
+The format of the repo should be `"github_username/github_repo"`.\
+Example: `COMMUNITY_REPOS = ["nunopenim/modules-universe"]`
 
 ------
 
@@ -123,28 +133,9 @@ Example: `LOGGING_CHATID = -100123456789`
 
 ------
 
-**TEMP_DL_DIR** - _datatype: `string`_:\
-The download path where to store downloaded file(s) (temporary).\
-Example: `TEMP_DL_DIR = "./downloads"` (config.ini: `TEMP_DL_DIR = ./downloads`)
-> Note: Windows uses backslashes for paths instead of slashes
-
-------
-
 **NOT_LOAD_MODULES** - _datatype: `list`_:\
 Skips to load specific module(s).\
 Example: `NOT_LOAD_MODULES = ["admin"]`
-
-------
-
-**COMMUNITY_REPOS** - _datatype: `list`_:\
-Community extra repos, leave as list of strings (or not). The format of the repo should be "<github_username>/<github_repo>".\
-Example: `COMMUNITY_REPOS = ["nunopenim/modules-universe"]`
-
-------
-
-**ALLOW_SIDELOAD** - _datatype: `boolean`_ (since v5.0.0):\
-Allow the bot to sideload modules from Telegram chats. By enabling this config you accept the risk of sideloading modules.\
-Example: `ALLOW_SIDELOAD = True` (config.ini: `ALLOW_SIDELOAD = yes`)
 
 ------
 
@@ -157,3 +148,32 @@ Example: `PKG_ENABLE_AUTO_UPDATE = True` (config.ini: `PKG_ENABLE_AUTO_UPDATE = 
 **PKG_DISABLE_AUTO_REBOOT** - _datatype: `boolean`_ (since v6.0.0):\
 Don't reboot automatically if new user modules are installed or uninstalled.\
 Example: `PKG_DISABLE_AUTO_REBOOT = True` (config.ini: `PKG_DISABLE_AUTO_REBOOT = yes`)
+
+------
+
+**STRING_SESSION** - _datatype: `string`_ (deprecated since v5.0.0):\
+The string session allows the userbot to login into your Telegram account.\
+**IMPORTANT: DO NOT SHARE THIS VALUE WITH ANYONE ELSE!**\
+Example: `STRING_SESSION = "1uphrg_fiewjfp9mcfewiopcmuipqiufie9um09c0m4u3t04vmu943tuvavtw0tvtOUN9Hipbljubwni987biwfq="`
+
+> Note: required for HyperUBot v4.1.0 and below
+
+------
+
+**TEMP_DL_DIR** - _datatype: `string`_:\
+The download path where to store downloaded file(s) (temporary).\
+Example: `TEMP_DL_DIR = "./downloads"` (config.ini: `TEMP_DL_DIR = ./downloads`)
+> Note: Windows uses backslashes for paths instead of slashes
+
+------
+
+**UBOT_LANG** - _datatype: `string`_:\
+Userbot display language.\
+Supported languages: English (EN), German (DE) and Portuguese (PT)\
+Example: `UBOT_LANG = "en"` (config.ini: `UBOT_LANG = en`)
+
+------
+
+**USERDATA** - _datatype: `string` (unmodifyable, since v5.0.1)_:\
+Links to the userdata directory path where modules are able to store\
+data there permanently.
