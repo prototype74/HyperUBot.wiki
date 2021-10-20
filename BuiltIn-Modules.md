@@ -392,7 +392,7 @@ Examples:\
 
 ------
 
-**pkg** rmrepo _list of owner/repo combos_ (since v6.0.0):\
+**.pkg** rmrepo _list of owner/repo combos_ (since v6.0.0):\
 Removes repos from given list of owner/repo combos from data.
 
 Examples:\
