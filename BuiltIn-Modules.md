@@ -1,5 +1,26 @@
 Modules (or also called plugins) are the core features of all userbots and offer commands or other kind of features which let the user to use them in Telegram chats. The main idea of modules is to keep stuff easy and offer features, Telegram does not offer to it's users by default. HyperUBot comes with some built-in modules. This page explains the usage of each module and their commands.
 
+<u>**Table of contents**</u>
+
+- [Administration](#administration)
+- [CAS Interface](#cas-interface)
+- [Chat Info](#chat-info)
+- [Deletions](#deletions)
+- [Feature Manager](#feature-manager)
+- [GitHub](#github)
+- [Member Info](#member-info)
+- [Messages](#messages)
+- [Miscellaneous](#miscellaneous)
+- [Modules Utils](#modules-utils)
+- [Package Manager](#package-manager)
+- [Scrappers](#scrappers)
+- [Sideloader](#sideloader)
+- [System Tools](#system-tools)
+- [Terminal](#terminal)
+- [Updater](#updater)
+- [User](#user)
+- [Web Tools](#web-tools)
+
 # Administration
 
 A module to help you to manage your or a friend's group easier. Includes common commands such as ban, unban, promote, etc.
@@ -181,7 +202,7 @@ The Feature Manager module allows the user to enable/disable a command/feature i
 
 <u>**Commands**</u>
 
-**.disable** _name of command/alias or feature_:\
+**.disable** _name of command/alias or feature_ (since v5.0.0):\
 Disable the given command or feature. Works with aliases too.
 
 Examples:\
@@ -190,12 +211,12 @@ Examples:\
 
 ------
 
-**.disabled**:\
+**.disabled** (since v6.0.0):\
 Lists all disabled features
 
 ------
 
-**.enable** _name of command/alias or feature_:\
+**.enable** _name of command/alias or feature_ (since v5.0.0):\
 Enable the given command or feature. Works with aliases too.
 
 Examples:\
@@ -371,7 +392,7 @@ Examples:\
 
 ------
 
-**pkg** rmrepo _list of owner/repo combos_:\
+**pkg** rmrepo _list of owner/repo combos_ (since v6.0.0):\
 Removes repos from given list of owner/repo combos from data.
 
 Examples:\
@@ -478,7 +499,7 @@ Shows info on bot server HDD storage.
 
 ------
 
-**.storage**:\
+**.sysd**:\
 Get system details.
 
 > Requires neofetch package to be installed
