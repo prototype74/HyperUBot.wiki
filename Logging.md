@@ -107,7 +107,7 @@ In case import `xyz_module` failed:
 
 # Get or view hyper.log file
 
-HyperUBot generates a log file `hyper.log` in it's root directory automatically everytime you run the bot. Restating the bot will also reset the log file. To view the log file, locate to HyperUBot's root directory and run the following command in your terminal:
+HyperUBot generates a log file `hyper.log` in it's root directory automatically everytime you run the bot. Restarting the bot will also reset the log file. To view the log file, locate to HyperUBot's root directory and run the following command in your terminal:
 
 - **POSIX systems**: `cat hyper.log`
 - **Windows**: `Get-Content hyper.log`
