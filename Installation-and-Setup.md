@@ -13,7 +13,7 @@ We made simple installers for both **POSIX** and **Windows** platforms which are
 > - It may be possible that not all distros come with `cURL` preinstalled. If it's not installed, install it first as the command below will fail without `cURL`!
 > - On some platforms the installer will require `sudo` to install the pre-requisites packages
 
-Execute the following command in your terminal to finally start to install HyperUBot:
+Run the following command in your terminal to finally start to install HyperUBot:
 ```shell
 bash -c "$(curl -fsSL https://raw.githubusercontent.com/prototype74/HyperUBot/master/installer.sh)"
 ```
@@ -32,7 +32,7 @@ If it prints `Restricted` then change it to `RemoteSigned`:
 ```PowerShell
 Set-ExecutionPolicy RemoteSigned -scope CurrentUser
 ```
-The Execution Policy has to be `RemoteSigned` as it's required for the [Scoop Package Manager](https://scoop.sh/) to allow us to install the required pre-requisites packages for HyperUBot. If you installed Python successfully and the Execution Policy is set to `RemoteSigned`, execute the following command in PowerShell to finally start to install HyperUBot:
+The Execution Policy has to be `RemoteSigned` as it's required for the [Scoop Package Manager](https://scoop.sh/) to allow us to install the required pre-requisites packages for HyperUBot. If you installed Python successfully and the Execution Policy is set to `RemoteSigned`, run the following command in PowerShell to finally start to install HyperUBot:
 ```PowerShell
 powershell -noexit "Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://raw.githubusercontent.com/prototype74/HyperUBot/master/installer.ps1')"
 ```
@@ -68,7 +68,7 @@ Just in case you're interested on which platforms we did run HyperUBot:
 
 # 2. HyperUBot's Setup Assistant (not so optional?)
 
-The Setup Assistant guides you through all required processes to run HyperUBot properly on your device such as creating the configuration files, getting your `App api_id` and `App api_hash`, generating a `String session`, installing the pip requirements etc. If you skipped, cancelled or whatever the Setup Assistant after the installation you can always start it again by locating to HyperUBot's directory and execute the following command in terminal:
+The Setup Assistant guides you through all required processes to run HyperUBot properly on your device such as creating the configuration files, getting your `App api_id` and `App api_hash`, generating a `String session`, installing the pip requirements etc. If you skipped, cancelled or whatever the Setup Assistant after the installation you can always start it again by locating to HyperUBot's directory and run the following command in terminal:
 
 - **POSIX systems**: `python3 setup.py` (if it fails, try it by python version e.g. `python3.8 setup.py`)
 - **Windows**: `python setup.py`
@@ -79,7 +79,7 @@ After the processes were successful, the Setup Assistant will offer you an optio
 
 # 3. Start HyperUBot
 
-Missed the start in Setup Assistant too? Don't worry, you can always start HyperUBot by locating to HyperUBot's directory in your Terminal and executing the following command:
+Missed the start in Setup Assistant too? Don't worry, you can always start HyperUBot by locating to HyperUBot's directory in your Terminal and running the following command:
 
 - **POSIX systems**: `python3 -m userbot` (if it fails, try it by python version e.g. `python3.8 setup.py`)
 - **Windows**: `python -m userbot`
