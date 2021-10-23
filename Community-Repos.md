@@ -4,7 +4,7 @@ Community repos are repositories which offer user modules made for HyperUBot. Th
 
 # Add new community repos to Package Manager
 
-Adding a repo is pretty easy. Just run `.pkg update <owner/repo>` in any chat where `owner` is the owner name of the repository and `repo` the name of community repository. Check the upper-left corner of this site, you will know what we mean then.
+Adding a repo is pretty easy. Just run `.pkg update owner/repo` in any chat where `owner` is the owner name of the repository and `repo` the name of community repository. Check the upper-left corner of this site, you will know what we mean then.
 
 Alternative you can add the `owner/repo`-combo in your `COMMUNITY_REPO` config e.g. `COMMUNITY_REPO = ["example/example_repo"]` and run `.pkg update` in any chat later.
 
