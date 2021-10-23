@@ -6,7 +6,7 @@ The Recovery System is a special service by HyperUBot. It should help the user t
 
 # Start the Recovery System
 
-To start into the Recovery System, locate to HyperUBot's directory and execute the following command:
+To start into the Recovery System, locate to HyperUBot's directory and run the following command:
 
 - **POSIX systems**: `python3 recovery.py` (if it fails, try it by python version e.g. `python3.8 recovery.py`)
 - **Windows**: `python recovery.py`
@@ -37,7 +37,7 @@ The Recovery System also offers an option to apply bot updates manually. To do s
 
 ### Get the update package manually on POSIX systems
 
-Locate to HyperUBot's directory and execute the following commands one by one in your terminal:
+Locate to HyperUBot's directory and run the following commands one by one in your terminal:
 
 ```shell
 mkdir releases
@@ -67,7 +67,7 @@ Check in releases directory if `update.zip` and `rules.py` exists or if the file
 
 ### Get the update package manually on Windows
 
-Locate to HyperUBot's directory and execute the following commands one by one in PowerShell:
+Locate to HyperUBot's directory and run the following commands one by one in PowerShell:
 
 ```PowerShell
 New-Item -Path . -Name "releases" -ItemType "directory"
@@ -101,7 +101,9 @@ Check in releases directory if `update.zip` and `rules.py` exists or if the file
 
 ### Get the commit ID
 
-Go to the [Releases](https://github.com/prototype74/HyperUBot/releases/latest) section of HyperUBot's repository. To the left side bar (mobile version: on top) there is the commit ID below (mobile version: it's next to) the tag version e.g. `6f9bda6` (v5.0.2 release). Copy it, you will **need** this ID to apply the recently downloaded update.
+![](https://github.com/prototype74/HyperUBot/wiki/resources/commit_id.jpg)
+
+Go to the [Releases](https://github.com/prototype74/HyperUBot/releases/latest) section of HyperUBot's repository. To the left side bar (mobile version: on top) there is the commit ID below (mobile version: it's next to) the tag version e.g. `c2c04f6` (v6.3.1 release) with a green check mark. Copy the ID, you will **need** it to apply the recently downloaded update.
 
 ### Apply the update manually
 
