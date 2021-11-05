@@ -145,9 +145,15 @@ Example: `PKG_ENABLE_AUTO_UPDATE = True` (config.ini: `PKG_ENABLE_AUTO_UPDATE = 
 
 ------
 
-**PKG_DISABLE_AUTO_REBOOT** - _datatype: `boolean`_ (since v6.0.0):\
+**PKG_DISABLE_AUTO_REBOOT** - _datatype: `boolean`_ (since v6.0.0; deprecated since v7.0.0):\
 Don't reboot automatically if new user modules are installed or uninstalled.\
 Example: `PKG_DISABLE_AUTO_REBOOT = True` (config.ini: `PKG_DISABLE_AUTO_REBOOT = yes`)
+
+------
+
+**SIDELOAD_NO_REBOOT** - _datatype: `boolean`_ (since v7.0.0):\
+Start the sideloaded module right after it's installed which does not prompt a reboot.\
+Example: `SIDELOAD_NO_REBOOT = True` (config.ini: `SIDELOAD_NO_REBOOT = yes`)
 
 ------
 
@@ -174,6 +180,6 @@ Example: `UBOT_LANG = "en"` (config.ini: `UBOT_LANG = en`)
 
 ------
 
-**USERDATA** - _datatype: `string` (unmodifyable, since v5.0.1)_:\
+**USERDATA** - _datatype: `string` (unmodifyable; since v5.0.1)_:\
 Links to the userdata directory path where modules are able to store\
 data there permanently.
