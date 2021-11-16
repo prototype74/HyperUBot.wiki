@@ -1,6 +1,6 @@
 # 1. Install HyperUBot! Remotely?
 
-We made simple installers for both **POSIX** and **Windows** platforms which are remotely executable. **POSIX systems are Android, Arch Linux, Debian distros, Red Hat distros and macOS**. The aim of these installers are to save up much time to the user by just running one command instead of 4 or 5 commands. To start the installation of HyperUBot follow the next section meant for your operating system.
+We made simple installers for both **POSIX** and **Windows** platforms which are remotely executable. **POSIX systems are Android, Arch distros, Debian distros, Red Hat distros and macOS**. The aim of these installers are to save up much time to the user by just running one command instead of 4 or 5 commands. To start the installation of HyperUBot follow the next section meant for your operating system.
 
 ![](https://github.com/prototype74/HyperUBot/wiki/resources/installer.png)
 
@@ -46,6 +46,8 @@ Set-ExecutionPolicy Restricted -scope CurrentUser
 
 Just in case you're interested on which platforms we did run HyperUBot:
 - AlmaLinux 8.4
+- Alpine Linux 3.14.2
+- Alpine Linux 3.15.0
 - Android 7.1.1
 - Android 8.0.0
 - Android 9
@@ -57,6 +59,7 @@ Just in case you're interested on which platforms we did run HyperUBot:
 - Linux Mint 20.2
 - macOS Big Sur 11.6
 - macOS Catalina 10.15.5
+- Manjaro 21.1.5
 - Ubuntu 18.04 LTS
 - Ubuntu 19.04
 - Ubuntu 20.04 LTS
