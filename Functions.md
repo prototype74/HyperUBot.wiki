@@ -4,7 +4,7 @@ HyperUBot does offer own predefined functions which are used by the core and bui
 
 - [userbot.include.*](#userbotinclude)
   - [userbot.include.aux_funcs](#userbotincludeaux_funcs)
-    - [fetch_user](#1-fetch_user)
+    - [fetch_entity](#1-fetch-entity)
     - [event_log](#2-event_log)
     - [isRemoteCMD](#3-isRemoteCMD)
     - [format_chat_id](#4-format_chat_id)
@@ -52,37 +52,37 @@ HyperUBot does offer own predefined functions which are used by the core and bui
 
 ## userbot.include.aux_funcs
 
-### 1. fetch_user()
+### 1. fetch_entity()
 
 **Syntax**:
 ```python
-async def fetch_user(event=None, full_user=False, get_chat=False, org_author=False)
+async def fetch_entity(event=None, full_obj=False, get_chat=False, org_author=False)
 ```
 
 **Description**:
-> Fetch the user (and chat) information from event
+> Fetch an user or channel (and a target chat) information from event
 
 **Arguments**:
-> _**event (Event)**: any event e.g. NewMessage_\
-> _**full_user (bool)**: fetch `FullUser` object instead_\
-> _**get_chat (bool)**: fetches `Chat/Channel` object to. This changes the return to a `tuple`_\
+> _**event (Event)**: any event e.g. `NewMessage`_\
+> _**full_obj (bool)**: fetch `ChatFull/UserFull` object instead. Does not work with groups._\
+> _**get_chat (bool)**: fetches `Chat/Channel` object too. This changes the return to a `tuple`_\
 > _**org_author (bool)**: focus to original author of a replied message_
 
 **Returns**:
-> - User object (default) or
-> - FullUser object if `full_user` is set to `True` or
-> - A tuple ((`User, Chat/Channel`) or (`FullUser, Chat/Channel`)) if `get_chat` is set to `True`
+> - `Channel/User` object (default) or
+> - `ChatFull/UserFull` object if `full_obj` is set to `True` or
+> - A tuple (`(Channel/User, Chat/Channel)` or `(ChatFull/UserFull, Chat/Channel)`) if `get_chat` is set to `True`
 
 **Example usage**:
 ```python
-from userbot.include.aux_funcs import fetch_user
+from userbot.include.aux_funcs import fetch_entity
 from userbot.sysutils.event_handler import EventHandler
 
 ehandler = EventHandler()
 
 @ehandler.on(command="example", outgoing=True)
 async def example(event):
-    user = fetch_user(event, full_user=True)
+    user = fetch_entity(event, full_obj=True)
     await event.edit(f"hi {user.first_name}!")
     return
 ```
