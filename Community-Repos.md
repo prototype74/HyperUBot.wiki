@@ -70,4 +70,4 @@ HyperUBot gets improvements, changes and additions which might be possible that 
 
 ---
 
-> Note: Always keep in mind that you take the full responsibility  about your repo and the modules you offer. We don't give support to users who facing issues with your modules.
+> Note: Always keep in mind that you take the full responsibility about your repo and the modules you offer. We don't give support to users who facing issues with your modules.
