@@ -8,17 +8,9 @@ HyperUBot does offer own predefined functions which are used by the core and bui
     - [event_log](#2-event_log)
     - [isRemoteCMD](#3-isRemoteCMD)
     - [format_chat_id](#4-format_chat_id)
-    - [shell_runner](#5-shell_runner)
-    - [pinger](#6-pinger)
-    - [getGitReview](#7-getGitReview)
-    - [sizeStrMaker](#8-sizeStrMaker)
-  - [userbot.sysutils.cas_api](#userbotincludecas_api)
-    - [get_user_data](#1-get_user_data)
-    - [isbanned](#2-isbanned)
-    - [banchecker](#3-banchecker)
-    - [vercheck](#4-vercheck)
-    - [offenses](#5-offenses)
-    - [timeadded](#6-timeadded)
+    - [pinger](#5-pinger)
+    - [getGitReview](#6-getGitReview)
+    - [sizeStrMaker](#7-sizeStrMaker)
   - [userbot.include.git_api](#userbotincludegit_api)
     - [vercheck](#1-vercheck)
     - [getData](#2-getData)
@@ -54,8 +46,7 @@ HyperUBot does offer own predefined functions which are used by the core and bui
     - [getDistro](#8-getDistro)
     - [os_name](#9-os_name)
     - [verAsTuple](#10-verAsTuple)
-    - [botVerAsTuple](#11-botVerAsTuple)
-    - [requiredVersion](#12-requiredVersion)
+    - [requiredVersion](#11-requiredVersion)
 
 # userbot.include.*
 
@@ -199,39 +190,7 @@ async def example(event):
     return
 ```
 
-### 5. shell_runner()
-
-**Syntax**:
-```python
-def shell_runner(commands: list)
-```
-
-**Description**:
-> Execute shell commands from given list with strings
-
-**Arguments**:
-> _**commands (list)**: list of a shell command (with options)_
-
-**Returns**:
-> the output as a string
-
-**Example usage**:
-```python
-from userbot.include.aux_funcs import shell_runner
-from userbot.sysutils.event_handler import EventHandler
-
-ehandler = EventHandler()
-
-@ehandler.on(command="example", outgoing=True)
-async def example(event):
-    output = shell_runner(["ls", "-l"])
-    await event.edit(output)
-    return
-```
-
-> **Caution**: executing shell commands may cause permanent changes to the userbot's machine!
-
-### 6. pinger()
+### 5. pinger()
 
 **Syntax**:
 ```python
@@ -261,7 +220,7 @@ async def example(event):
     return
 ```
 
-### 7. getGitReview()
+### 6. getGitReview()
 
 **Syntax**:
 ```python
@@ -295,7 +254,7 @@ async def example(event):
     return
 ```
 
-### 8. sizeStrMaker()
+### 7. sizeStrMaker()
 
 **Syntax**:
 ```python
@@ -323,245 +282,6 @@ ehandler = EventHandler()
 async def example(event):
     readable_size = sizeStrMaker(2048)  # -> "2KB"
     await event.edit(readable_size)
-    return
-```
-
-## userbot.include.cas_api
-
-This API is based on [pyCombotCAS_API](https://github.com/nunopenim/pyCombotCAS_API) by nunopenim. Also it is powered by [CAS](https://cas.chat/)
-
-### 1. get_user_data()
-
-**Syntax**:
-```python
-def get_user_data(user_id)
-```
-
-**Description**:
-> Request to get relevant information data from CAS API Server. Data only includes the ID of the user, offenses and the time of ban if the person is actually CAS Banned.
-
-**Arguments**:
-> _**user_id (str or int)**: user id_
-
-**Returns**:
-> a dict with relevant information data
-
-**Example usage**:
-```python
-from userbot.include.cas_api import get_user_data
-from userbot.sysutils.event_handler import EventHandler
-
-ehandler = EventHandler()
-
-@ehandler.on(command="example", hasArgs=True, outgoing=True)
-async def example(event):
-    user_id = event.pattern_match.group(1)  # get arg from event
-    if not user_id:
-        await event.edit("No id given!")
-        return
-    try:
-        user_id = int(user_id)
-    except:
-        await event.edit("Given ID isn't an ID!!1!1!")
-        return
-    getData = get_user_data(user_id)
-    return
-```
-
-### 2. isbanned()
-
-**Syntax**:
-```python
-def isbanned(userdata)
-```
-
-**Description**:
-> Checks from given `userdata` if the person is CAS Banned
-
-**Arguments**:
-> _**userdata (dict)**: `userdata` requested from CAS API Server_
-
-**Returns**:
-> `True` if the person is CAS Banned else `False`
-
-**Example usage**:
-```python
-from userbot.include.cas_api import get_user_data, isbanned
-from userbot.sysutils.event_handler import EventHandler
-
-ehandler = EventHandler()
-
-@ehandler.on(command="example", hasArgs=True, outgoing=True)
-async def example(event):
-    user_id = event.pattern_match.group(1)  # get arg from event
-    if not user_id:
-        await event.edit("No id given!")
-        return
-    try:
-        user_id = int(user_id)
-    except:
-        await event.edit("Given ID isn't an ID!!1!1!")
-        return
-    getData = get_user_data(user_id)
-    banned = isbanned(getData)
-    if banned:
-        await event.edit(f"ID '{user_id}' is CAS Banned!")
-    return
-```
-
-### 3. banchecker()
-
-**Syntax**:
-```python
-def banchecker(userdata):
-```
-
-**Description**:
-> Checks from given `userdata` if the person is CAS Banned
-
-**Arguments**:
-> _**userdata (dict)**: `userdata` requested from CAS API Server_
-
-**Returns**:
-> `True` if the person is CAS Banned else `False`
-
-**Example usage**:
-```python
-from userbot.include.cas_api import get_user_data, banchecker
-from userbot.sysutils.event_handler import EventHandler
-
-ehandler = EventHandler()
-
-@ehandler.on(command="example", hasArgs=True, outgoing=True)
-async def example(event):
-    user_id = event.pattern_match.group(1)  # get arg from event
-    if not user_id:
-        await event.edit("No id given!")
-        return
-    try:
-        user_id = int(user_id)
-    except:
-        await event.edit("Given ID isn't an ID!!1!1!")
-        return
-    getData = get_user_data(user_id)
-    banned = banchecker(getData)
-    if banned:
-        await event.edit(f"ID '{user_id}' is CAS Banned!")
-    return
-```
-
-### 4. vercheck()
-
-**Syntax**:
-```python
-def vercheck() -> str
-```
-
-**Description**:
-> Check the version of local CAS API (not server)
-
-**Arguments**:
-> `None`
-
-**Returns**:
-> version as string
-
-**Example usage**:
-```python
-from userbot.include.cas_api import vercheck
-from userbot.sysutils.event_handler import EventHandler
-
-ehandler = EventHandler()
-
-@ehandler.on(command="example", outgoing=True)
-async def example(event):
-    await event.edit(f"The local CAS API version is {vercheck()}")
-    return
-```
-
-### 5. offenses()
-
-**Syntax**:
-```python
-def offenses(userdata)
-```
-
-**Description**:
-> Get the offenses from given `userdata`
-
-**Arguments**:
-> _**userdata (dict)**: `userdata` requested from CAS API Server_
-
-**Returns**:
-> number of offenses else `None`
-
-**Example usage**:
-```python
-from userbot.include.cas_api import get_user_data, offenses
-from userbot.sysutils.event_handler import EventHandler
-
-ehandler = EventHandler()
-
-@ehandler.on(command="example", hasArgs=True, outgoing=True)
-async def example(event):
-    user_id = event.pattern_match.group(1)  # get arg from event
-    if not user_id:
-        await event.edit("No id given!")
-        return
-    try:
-        user_id = int(user_id)
-    except:
-        await event.edit("Given ID isn't an ID!!1!1!")
-        return
-    getData = get_user_data(user_id)
-    off_counts = offenses(getData)
-    if off_counts:
-        await event.edit(f"The ID '{user_id}' has "
-                         f"{off_counts} offenses")
-    return
-```
-
-### 6. timeadded()
-
-**Syntax**:
-```python
-def timeadded(userdata)
-```
-
-**Description**:
-> Get the ban time from given `userdata`
-
-**Arguments**:
-> _**userdata (dict)**: `userdata` requested from CAS API Server_
-
-**Returns**:
-> the time as `datetime` object else `None`
-
-**Example usage**:
-```python
-from userbot.include.cas_api import get_user_data, timeadded
-from userbot.sysutils.event_handler import EventHandler
-
-ehandler = EventHandler()
-
-@ehandler.on(command="example", hasArgs=True, outgoing=True)
-async def example(event):
-    user_id = event.pattern_match.group(1)  # get arg from event
-    if not user_id:
-        await event.edit("No id given!")
-        return
-    try:
-        user_id = int(user_id)
-    except:
-        await event.edit("Given ID isn't an ID!!1!1!")
-        return
-    getData = get_user_data(user_id)
-    ban_time = timeadded(getData)
-    if ban_time:
-        ban_time = (f"`{ban_time.strftime('%b %d, %Y')} - "
-                    f"{ban_time.time()} {ban_time.tzname()}`")
-        await event.edit(f"The ID '{user_id}' is "
-                         f"banned since {ban_time}")
     return
 ```
 
@@ -1514,38 +1234,7 @@ async def example(event):
     return
 ```
 
-### 11. botVerAsTuple()
-
-**Syntax**:
-```python
-def botVerAsTuple() -> tuple
-```
-
-**Description**:
-> Get the version of HyperUBot as `tuple`. It converts the version with the function `verAsTuple()`
-
-**Arguments**:
-> `None`
-
-**Returns**:
-> the version of HyperUBot as `tuple`
-
-**Example usage**:
-```python
-from userbot.sysutils.sys_funcs import botVerAsTuple
-
-if botVerAsTuple() >= (6, 0, 0):
-    from userbot.sysutils.sys_funcs import strlist_to_list
-else:
-    from userbot.include.aux_funcs import strlist_to_list
-
-str_list = "['example', 4, 'example2' 1000]"
-str_list = strlist_to_list(str_list)
-for elem in str_list:
-    print(elem)
-```
-
-### 12. requiredVersion()
+### 11. requiredVersion()
 
 **Syntax**:
 ```python
