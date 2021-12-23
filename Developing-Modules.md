@@ -381,12 +381,12 @@ There is a cool function which is able to `wrap` your commands or features, and 
 Example usage:
 
 ```python
+from userbot.version import VERSION_TUPLE  # import bot version (tuple)
 from userbot.sysutils.event_handler import EventHandler
 from userbot.sysutils.registration import (register_cmd_usage,
                                            register_module_desc,
                                            register_module_info)
-from userbot.sysutils.sys_funcs import (botVerAsTuple,  # import bot version
-                                        requiredVersion, # import requiredVersion
+from userbot.sysutils.sys_funcs import (requiredVersion, # import requiredVersion
                                         verAsTuple)  # convert string version to tuple
 from logging import getLogger
 
@@ -409,10 +409,10 @@ async def example2(event):
 
 
 # Register usages only if HyperUBot version match required versions
-if verAsTuple("4.0.0") >= botVerAsTuple() and \
-   verAsTuple("5.0.0") <= botVerAsTuple():
+if verAsTuple("4.0.0") >= VERSION_TUPLE and \
+   verAsTuple("5.0.0") <= VERSION_TUPLE:
     register_cmd_usage("example", None, "Very example, wow.")
-if verAsTuple("5.0.2") == botVerAsTuple():
+if verAsTuple("5.0.2") == VERSION_TUPLE:
     register_cmd_usage("example2", None, "Very much example, very wow.")
 
 register_module_desc("I'm an example module!")
