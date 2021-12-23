@@ -4,7 +4,7 @@ HyperUBot does offer own predefined functions which are used by the core and bui
 
 - [userbot.include.*](#userbotinclude)
   - [userbot.include.aux_funcs](#userbotincludeaux_funcs)
-    - [fetch_entity](#1-fetch-entity)
+    - [fetch_entity](#1-fetch_entity)
     - [event_log](#2-event_log)
     - [isRemoteCMD](#3-isRemoteCMD)
     - [format_chat_id](#4-format_chat_id)
