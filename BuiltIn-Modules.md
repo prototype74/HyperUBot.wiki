@@ -503,10 +503,11 @@ The updater module allows the user to update the userbot to the latest release i
 
 <u>**Commands**</u>
 
-**.update** _upgrade_:\
+**.update** _`upgrade`_:\
 Checks for updates, and if available, displays the latest version and instructions.
 
 Example:\
+`.update`\
 `.update upgrade`
 
 > Note: updating HyperUBot using `.update` isn't recommended if the directory is a local git repository as it could break the git history
