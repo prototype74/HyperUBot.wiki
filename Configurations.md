@@ -14,6 +14,7 @@ Since v5.0.0, the `App api_id (API Key)`, `App api_hash (API Hash)` and the `Str
 
 The Secure-Config-Updater creates an AES256 encrypted file with your `App api_id (API Key)`, `App api_hash (API Hash)` and `String session` stored. If a secure config is required, locate to HyperUBot's directory in your terminal and run the following command:
 
+- **Docker**: Run docker image/container then select `Secure-Config-Updater`
 - **POSIX systems**: `python3 update_secure_cfg.py` (if it fails, try it by python version e.g. `python3.8 update_secure_cfg.py`)
 - **Windows**: `python update_secure_cfg.py`
 
@@ -69,7 +70,6 @@ class ConfigClass(object):
     COMMUNITY_REPOS = ["myAccount/myRepo"]
     ALLOW_SIDELOAD = False
     PKG_ENABLE_AUTO_UPDATE = True
-    PKG_DISABLE_AUTO_REBOOT = False
     MY_CUSTOM_CONFIG_1 = "custom stuff"  # your custom config
     MY_CUSTOM_CONFIG_2 = 123456789  # your custom config
 ```
