@@ -115,7 +115,7 @@ Example: `CLIENT_RETRY_DELAY = 10`
 ------
 
 **COMMUNITY_REPOS** - _datatype: `list`_:\
-Community extra repos, includes a list of string with owner/repo-combost.\
+Community extra repos, includes a list of string with owner/repo-combos.\
 The format of the repo should be `"github_username/github_repo"`.\
 Example: `COMMUNITY_REPOS = ["nunopenim/modules-universe"]`
 
@@ -170,6 +170,14 @@ Example: `STRING_SESSION = "1uphrg_fiewjfp9mcfewiopcmuipqiufie9um09c0m4u3t04vmu9
 The download path where to store downloaded file(s) (temporary).\
 Example: `TEMP_DL_DIR = "./downloads"` (config.ini: `TEMP_DL_DIR = ./downloads`)
 > Note: Windows uses backslashes for paths instead of slashes
+
+------
+
+**TERMINAL_USE_BIN_BASH** - _datatype: `boolean`_ (since v7.0.0):\
+**POSIX only**: use Bash (/bin/bash) as shell executor instead of sh (/bin/sh) 
+in terminal module.\
+Example: `TERMINAL_USE_BIN_BASH = True` (config.ini: `TERMINAL_USE_BIN_BASH = yes`)
+> Note: This config has no effect on Windows (PowerShell)
 
 ------
 
