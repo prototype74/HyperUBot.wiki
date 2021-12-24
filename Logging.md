@@ -12,7 +12,7 @@ _`[DATE TIME] PROCESS_ID LEVEL: PROGRAM_NAME: FUNCTION_NAME: MESSAGE [FILE_NAME:
 
 # Log levels
 
-The following levels are being used by HyperUBot's logger: `INFO`, `WARN`, `ERROR` and `CRITICAL`. `DEBUG` is not being used as it may spam the terminal too much. All supported log levels do print the output in a differnt color:
+The following levels are being used by HyperUBot's logger: `INFO`, `WARN`, `ERROR` and `CRITICAL`. `DEBUG` is not being used as it may spam the terminal too much. All supported log levels do print the output in a different color:
 - `I` (`INFO`) -> Plain text (not colored)
 - `W` (`WARN`) -> Yellow colored output
 - `E` (`ERROR`) -> Red colored output
