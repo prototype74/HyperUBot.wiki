@@ -24,7 +24,7 @@ This option will start HyperUBot normally without any special argument.
 
 ## 2. Start HyperUBot (safe mode)
 
-This option will start HyperUBot into safemode. Safmode is a special start which disables all user modules. Useful to remove broken/faulty modules without getting spammed with errors.
+This option will start HyperUBot into safe mode. Safe mode is a special start which disables all user modules. Useful to remove broken/faulty modules without getting spammed with errors.
 
 > Note: not supported on Windows
 
