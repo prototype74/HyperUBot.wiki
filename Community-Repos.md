@@ -46,11 +46,11 @@ But still do us a favor and follow the basic rules:
 - Avoid duplicate commands, HyperUBot does not load equal commands. We have made a [list of taken commands](https://github.com/prototype74/HyperUBot/wiki/Taken-Commands-Reference) to check if a command isn't taken already
 - Don't create modules that do spam too much, don't forget, the more a module does spam on Telegram the higher the chance the user who uses the module get (temporary) banned. A first symptome is a [FloodWaitError](https://docs.telethon.dev/en/latest/concepts/errors.html#avoiding-limits) in terminal.
 
-Well we can't check if you actually did follow the rules, neither we can take down modules from GitHub that does do harmful stuff but take our advice, no one will use hardmful modules, so don't even bother to create some. However you are free to do whatever you want to your community repo. Create nice modules no one did made before, people will surely to use and like them!
+Well we can't check if you actually did follow the rules, neither we can take down modules from your repository that does do harmful stuff but take our advice, no one will use harmful modules, so don't even bother to create some. However you are free to do whatever you want to your community repo. Create nice modules no one did made before, people will surely to use and like them!
 
 ## Release the kraken... your modules!
 
-To release your modules, locate to `Release` section and hit the `Draft a new releae` button. There you can upload your modules to the footer as assets. This is also how HyperUBot's Package Manager does check for your community repos: it checks for assets in the latest release on GitHub.
+To release your modules, locate to `Release` section and hit the `Draft a new release` button. There you can upload your modules to the footer as assets. This is also how HyperUBot's Package Manager does check for your community repos: it checks for assets in the latest release on GitHub.
 
 > Note: Don't forget to set a proper version (tag of release). It will be visible in Package Manager!
 
