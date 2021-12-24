@@ -17,7 +17,7 @@ In order to get a new String Session, you need to create a new Application or us
 
 ![](https://github.com/prototype74/HyperUBot/wiki/resources/mytelegram_ids.jpg)
 
-> **Note**: These values are individual and shouldn't be shared with anyone else, as these values allow the person to login into your account
+> **Note**: These values are unique and you shouldn't share these with anyone else, as these values allow the person to login into your account
 
 # Get a new String Session
 
