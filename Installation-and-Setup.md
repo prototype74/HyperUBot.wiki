@@ -196,26 +196,17 @@ docker run -it hyperubot
 
 Just in case you're interested on which platforms we did run HyperUBot:
 - AlmaLinux 8.4
-- Alpine Linux 3.14.2
-- Alpine Linux 3.15.0
-- Android 7.1.1
-- Android 8.0.0
-- Android 9
-- Android 10
-- Android 11
+- Alpine Linux 3.14.2/3.15.0
+- Android 7.1.1/8.0.0/9/10/11
 - Arch Linux
-- Fedora 33
-- Fedora 34
+- Docker 20.10.11 (local)
+- Fedora 33/34
 - Linux Mint 20.2
 - macOS Big Sur 11.6
 - macOS Catalina 10.15.5
 - Manjaro 21.1.5
-- Ubuntu 18.04 LTS
-- Ubuntu 19.04
-- Ubuntu 20.04 LTS
-- Ubuntu 21.04
-- Windows 10 Home (PowerShell 5.1)
-- Windows 11 Home (PowerShell 5.1)
+- Ubuntu 18.04 LTS/19.04/20.04 LTS/21.04
+- Windows 10/11 Home (PowerShell 5.1)
 - Windows 11 Pro (PowerShell 5.1)
 - Windows Subsystem for Linux (Ubuntu 20.04 LTS)
 
