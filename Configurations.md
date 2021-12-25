@@ -189,5 +189,4 @@ Example: `UBOT_LANG = "en"` (config.ini: `UBOT_LANG = en`)
 ------
 
 **USERDATA** - _datatype: `string` (unmodifyable; since v5.0.1)_:\
-Links to the userdata directory path where modules are able to store\
-data there permanently.
+Links to the userdata directory path where modules are able to store data there permanently.
