@@ -790,7 +790,7 @@ def register_module_desc(description: str)
 ```
 
 **Description**:
-> Registers the description of a module which will be viewable in `.modules`
+> Registers the description of a module which will be viewable in `.mods`
 
 **Arguments**:
 > _**description (string)**: (detailed) description of a module_
@@ -822,7 +822,7 @@ def register_module_info(name: str, authors=None, version=None)
 ```
 
 **Description**:
-> Registers the information about a module which will be viewable in `.modules`
+> Registers the information about a module which will be viewable in `.mods`
 
 **Arguments**:
 > _**name (string)**: name of module_\
@@ -1254,12 +1254,12 @@ def requiredVersion(min_ver: str, max_ver: str, empty_func: bool = False)
 
 **Example usage**:
 ```python
+from userbot.version import VERSION_TUPLE  # import bot version (tuple)
 from userbot.sysutils.event_handler import EventHandler
 from userbot.sysutils.registration import (register_cmd_usage,
                                            register_module_desc,
                                            register_module_info)
-from userbot.sysutils.sys_funcs import (botVerAsTuple,  # import bot version
-                                        requiredVersion, # import requiredVersion
+from userbot.sysutils.sys_funcs import (requiredVersion, # import requiredVersion
                                         verAsTuple)  # convert string version to tuple
 from logging import getLogger
 
@@ -1282,10 +1282,10 @@ async def example2(event):
 
 
 # Register usages only if HyperUBot version match required versions
-if verAsTuple("4.0.0") >= botVerAsTuple() and \
-   verAsTuple("5.0.0") <= botVerAsTuple():
+if verAsTuple("4.0.0") >= VERSION_TUPLE and \
+   verAsTuple("5.0.0") <= VERSION_TUPLE:
     register_cmd_usage("example", None, "Very example, wow.")
-if verAsTuple("5.0.2") == botVerAsTuple():
+if verAsTuple("5.0.2") == VERSION_TUPLE:
     register_cmd_usage("example2", None, "Very much example, very wow.")
 
 register_module_desc("I'm an example module!")
