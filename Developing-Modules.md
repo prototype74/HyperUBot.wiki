@@ -202,7 +202,7 @@ register_module_desc("description")
 register_module_info("name", "author(s)", "version")
 ```
 
-As soon as your information are successfully registered, you can view them with the `.modules` or `.listcmds <your cmd>` commands
+As soon as your information are successfully registered, you can view them with the `.mods` or `.lcmds <your cmd>` commands
 
 Example usage:
 
