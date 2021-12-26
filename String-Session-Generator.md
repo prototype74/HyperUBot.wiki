@@ -35,7 +35,7 @@ The String-Session-Generator will prompt you for the following information:
 
 1. Your `App api_id` and `App api_hash`
 2. Your phone number to interact as userbot
-3. Your account's password, if the Two-Step Verification is enabled
+3. Your account's password, if the Two-factor authentication (2FA) is enabled
 4. Your verification code
 
 If everything went fine, you should see a **long string** in your terminal (may be green colored). The String-Session-Generator will suggest you to store the generated string into a [secured configuration](https://github.com/prototype74/HyperUBot/wiki/Configurations#secure-configs) to keep it safe from unauthorized access.
