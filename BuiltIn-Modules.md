@@ -206,6 +206,11 @@ A module that takes use of the GitHub API. This module allows you to check for r
 
 <u>**Commands**</u>
 
+**.gitrate** (alias **.gitlimit**) (since v7.1.0):\
+Get the user's current rate limit from GitHub API such as REST API or Search API.
+
+------
+
 **.git** _`user/repo`_:\
 Checks for releases on the specified user/repo combination
 
