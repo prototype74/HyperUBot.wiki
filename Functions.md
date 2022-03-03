@@ -13,9 +13,10 @@ HyperUBot does offer own predefined functions which are used by the core and bui
     - [sizeStrMaker](#7-sizeStrMaker)
   - [userbot.include.git_api](#userbotincludegit_api)
     - [vercheck](#1-vercheck)
-    - [getData](#2-getData)
-    - [getLatestData](#3-getLatestData)
-    - [getReleaseData](#4-getReleaseData)
+    - [getRateLimit](#2-getRateLimit)
+    - [getData](#3-getData)
+    - [getLatestData](#4-getLatestData)
+    - [getReleaseData](#5-getReleaseData)
   - [userbot.include.language_processor](#userbotincludelanguage_processor)
     - [getBotLangCode](#1-getBotLangCode)
     - [getBotLang](#2-getBotLang)
@@ -318,7 +319,37 @@ async def example(event):
     return
 ```
 
-### 2. getData()
+### 2. getRateLimit()
+
+**Syntax**:
+```python
+def getRateLimit()
+```
+
+**Description**:
+> Get the current user's API Rate Limit
+
+**Arguments**:
+> `None`
+
+**Returns**:
+> resources from GitHub as dict
+
+**Example usage**:
+```python
+from userbot.include.git_api import getRateLimit
+from userbot.sysutils.event_handler import EventHandler
+
+ehandler = EventHandler()
+
+@ehandler.on(command="example", outgoing=True)
+async def example(event):
+    res = getRateLimit()
+    await event.edit(f"REST API: {rest['core']} calls remaining")
+    return
+```
+
+### 3. getData()
 
 **Syntax**:
 ```python
@@ -353,7 +384,7 @@ async def example(event):
     return
 ```
 
-### 3. getLatestData()
+### 4. getLatestData()
 
 **Syntax**:
 ```python
@@ -389,7 +420,7 @@ async def example(event):
     return
 ```
 
-### 4. getReleaseData()
+### 5. getReleaseData()
 
 **Syntax**:
 ```python
