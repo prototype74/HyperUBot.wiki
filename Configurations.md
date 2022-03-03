@@ -182,8 +182,13 @@ Example: `TERMINAL_USE_BIN_BASH = True` (config.ini: `TERMINAL_USE_BIN_BASH = ye
 ------
 
 **UBOT_LANG** - _datatype: `string`_:\
-Userbot display language.\
-Supported languages: English (EN), German (DE) and Portuguese (PT)\
+Userbot display language.
+
+Supported languages:
+- English (EN)
+- German (DE)
+- Portuguese (PT)
+
 Example: `UBOT_LANG = "en"` (config.ini: `UBOT_LANG = en`)
 
 ------
