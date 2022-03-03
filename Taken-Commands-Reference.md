@@ -18,6 +18,7 @@ This contains a sorted (A-Z) list of all the commands used in a stock HyperUBot 
 - `.enable` - Feature manager module (_feature_manager.py)
 - `.getlink` - Chat Info module (chatinfo.py)
 - `.git` - GitHub module (github.py)
+- `.gitrate` (alias `.gitlimit`) - GitHub module (github.py)
 - `.id` (alias `.userid`) - User module (user.py)
 - `.info` - User module (user.py)
 - `.kick` - Administration module (admin.py)
