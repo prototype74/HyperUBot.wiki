@@ -188,5 +188,13 @@ Example: `UBOT_LANG = "en"` (config.ini: `UBOT_LANG = en`)
 
 ------
 
+**UPDATER_ENABLE_SCHEDULER** - _datatype: `boolean`_ (since v7.1.0):\
+Check for bot updates once each day. If there is a new update available 
+the update scheduler will notify the user about it by sending a message to 
+it's saved messages.\
+Example: `UPDATER_ENABLE_SCHEDULER = True` (config.ini: `UPDATER_ENABLE_SCHEDULER = yes`)
+
+------
+
 **USERDATA** - _datatype: `string` (unmodifyable; since v5.0.1)_:\
 Links to the userdata directory path where modules are able to store data there permanently.
