@@ -18,21 +18,46 @@ There are some options such as start options to HyperUBot, applying updates manu
 
 ## 1. Start HyperUBot
 
-This option will start HyperUBot normally without any special argument.
+This option will open a submenu which allow the user to decide to start the 
+userbot in normal or special mode
 
-> Note: not supported on Windows
+### 1.1 Normal
+Starts the userbot in normal mode without any special argument
 
-## 2. Start HyperUBot (safe mode)
+### 1.2 Safe mode
+Starts the userbot in a special mode with the following restrictions:
+- Disabled user modules
+- Only `UBOT_LANG` config will be loaded from optional configurations (if available)
 
-This option will start HyperUBot into safe mode. Safe mode is a special start which disables all user modules. Useful to remove broken/faulty modules without getting spammed with errors.
+This is useful to remove broken/faulty modules without getting spammed with errors.
 
-> Note: not supported on Windows
+### 1.3  Advanced safe mode:
+Similar to `Safe mode` but with additional restrictions:
+- Includes everything from safe mode
+- Only core built-in modules
 
-## 3. Clear caches
+Core built-in modules are:
+- Feauture Manager
+- Modules Utils 
+- Package Manager
+- System Tools
+- Updater
+
+### 1.4 Core only mode:
+Starts the userbot in an emergency mode with the following restrictions:
+- Includes everything from advanced safe mode
+- Disabled all modules
+- Optional configs will not be loaded at all
+
+This option is very unlikely to need but useful to check if crashes are caused by built-in modules and/or optional configs.
+
+> Note: `Start HyperUBot` is not available on Windows
+
+## 2. Clear caches
 
 Clears the generated CPython caches in HyperUBot. Useful to remove leftovers from deleted modules.
 
-## 4. Apply update
+## 3. Apply update
 
 The Recovery System also offers an option to apply bot updates manually. To do so, you need to get `update.zip`, it's `rules.py` and create the required directory manually **before you start the recovery**.
 
@@ -115,17 +140,17 @@ Go to the [Releases](https://github.com/prototype74/HyperUBot/releases/latest) s
 
 > That's it! It's definitely more complex than the automatic way, the Updater module usually do. So apply update manually only if it's actually necessary.
 
-## 5. Backup current version
+## 4. Backup current version
 
 This will backup the current installed version. Generated backups are stored in a `backup` folder in HyperUBot's directory. If a backup with the same version does exist already, the Recovery System will **overwrite** the old backup archive.
 
-## 6. Restore
+## 5. Restore
 
 Lists generated backups and restores the selected backup archive.
 
 > **Warning**: performing a restore **CANNOT** be undone!
 
-## 7. Reinstall HyperUBot
+## 6. Reinstall HyperUBot
 
 This option will delete all downloaded user modules, the configurations including the string session and any other data in HyperUBot's directory. At last, the latest release will be installed automatically and you have to [setup](https://github.com/prototype74/HyperUBot/wiki/Installation-and-Setup#2-hyperubots-setup-assistant-not-so-optional) everything again
 
