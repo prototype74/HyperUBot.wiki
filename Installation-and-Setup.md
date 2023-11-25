@@ -197,7 +197,7 @@ docker run -it hyperubot
 Just in case you're interested on which platforms we did run HyperUBot:
 - AlmaLinux 8.4
 - Alpine Linux 3.14.2/3.15.0
-- Android 7.1.1/8.0.0/9/10/11/12
+- Android 7.1.1 to 14
 - Arch Linux
 - Docker 20.10.11 (local)
 - Fedora 33/34
